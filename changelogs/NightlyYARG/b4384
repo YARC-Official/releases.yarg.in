@@ -1,0 +1,10 @@
+{
+  "commits": [
+    {
+      "sha": "d2becffd4e35af1966cb1e683089ac278efb0503",
+      "author": "wyrdough",
+      "summary": "Fix replay pause menu immediately unpausing when activated by controller menu pause binding",
+      "description": ""
+    }
+  ]
+}
