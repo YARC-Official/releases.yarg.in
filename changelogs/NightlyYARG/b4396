@@ -1,0 +1,76 @@
+{
+  "commits": [
+    {
+      "sha": "c1676b257f12e9801b9c1ddd3e1af934bc21664f",
+      "author": "Dansla116",
+      "summary": "Add Profile Statistics to Profile Overview (#1740)",
+      "description": "* Add more stats to Profile Overview\n\n* Add even more stats to Profile Overview and UI Polish\n\n* Add YARG Official Score and rearrange stats\n\n* Add more favorites, aggregate vocals, change verbiage\n\n* Add Average Stars stat\n\n* Code cleanup, remove LINQ and some braces\n\n* Fix font-regression and adjust highlight/scroll behavior\n\n* Change Total Time Played from days/hours/minutes to just hours/minutes\n\n* Fix label/data spacing regression"
+    },
+    {
+      "sha": "0ae87502180751bdf48e82231c86d4f9dfbde5c1",
+      "author": "polson",
+      "summary": "Strip line breaks from binding set names to fix overlapping text (#1794)",
+      "description": ""
+    },
+    {
+      "sha": "d35a8733a462dcef0fc6291fbe2e877641928db3",
+      "author": "polson",
+      "summary": "Fix vocal percussion hits not registering from keyboard and mouse bindings (#1793)",
+      "description": ""
+    },
+    {
+      "sha": "a876a15665f95318974a8bb72ff5b8e7ea97f6d2",
+      "author": "polson",
+      "summary": "Allow MIDI CC controls to be bound to buttons (#1795)",
+      "description": ""
+    },
+    {
+      "sha": "31dcb445aad1ae64ffe9145673fa0314f6851843",
+      "author": "polson",
+      "summary": "Fix stretched highway preview in settings (#1796)",
+      "description": "* Fix settings highway preview stretching after the preview panel resizes\n\n* Recreate settings preview texture when the window is resized\n\n* Match highway fade mask size to the camera target to fix errors after resizing\n\n* Move preview resize check into CameraPreviewTexture and let the fitter own texture binding"
+    },
+    {
+      "sha": "9b92c3fdfa33761819fca39c405d5618d9f7cfdf",
+      "author": "polson",
+      "summary": "Update Minis to fix crash on MIDI device disconnect and migrate renamed CC bindings (#1797)",
+      "description": ""
+    },
+    {
+      "sha": "9973c8c01d356a248a26cc8dacaf2a62412d5aca",
+      "author": "polson",
+      "summary": "Keep career progress on screen when every player sits out (#1803)",
+      "description": ""
+    },
+    {
+      "sha": "5412058f092baa6d860d8759bdac17a7c57d6c16",
+      "author": "polson",
+      "summary": "Load player presets before refreshing the active player list (#1804)",
+      "description": ""
+    },
+    {
+      "sha": "fa893b6c752bd5081bb743796e7edbecd30065a2",
+      "author": "polson",
+      "summary": "Remove the automatic playback buffer setting (#1805)",
+      "description": ""
+    },
+    {
+      "sha": "e2d6381d692c28320b3d84f9f9cfbda84f9d8a21",
+      "author": "polson",
+      "summary": "Fix background video freezing with a video_start_time under 25 ms (#1806)",
+      "description": ""
+    },
+    {
+      "sha": "75edae0ef5fc76d171290cc32815e06a37b09f18",
+      "author": "polson",
+      "summary": "Stop looping the background video when a song sets video_loop = 0 (#1807)",
+      "description": ""
+    },
+    {
+      "sha": "8491ae938ed6772ce284df0f5361cbbe011034a3",
+      "author": "polson",
+      "summary": "Core pointer for video_loop = 0 and missed kicks in chords fixes",
+      "description": ""
+    }
+  ]
+}
