@@ -1,0 +1,82 @@
+{
+  "commits": [
+    {
+      "sha": "c11e96095825d7724577127b41efd4431b738198",
+      "author": "Supersonicboss1",
+      "summary": "PART KEYS GHL and [GHLKeys] chart support (#1813)",
+      "description": "* 6L Keys track support\n\n- MIDI track `PART KEYS GHL`\n- .chart instrument `GHLKeys`\n\n* move 6LK to end of SortAttribute\n\n- otherwise, it would change the sort indices i think\n\n* Prefab updates for spritesheet changes\n\n* knob\n\n* core ptr"
+    },
+    {
+      "sha": "10c98eb18f10ae83604463b8d8816191aeb29c29",
+      "author": "Supersonicboss1",
+      "summary": "nudge artist name down slightly in HistoryView",
+      "description": ""
+    },
+    {
+      "sha": "e15d689344e2ac6ae48ee1d74d25ce2ca7f0cefd",
+      "author": "Supersonicboss1",
+      "summary": "Core pointer update for... a lot of things",
+      "description": ""
+    },
+    {
+      "sha": "deaaaec222cec22e9be800a2faa0a1632b7f846d",
+      "author": "Supersonicboss1",
+      "summary": "Update static lyrics to always use lyric time not phrase time",
+      "description": ""
+    },
+    {
+      "sha": "2128d5041e5ea1fe15521009891edf689faef584",
+      "author": "Supersonicboss1",
+      "summary": "Adjust star score thresholds based on star power/unison presence in chart (#1814)",
+      "description": ""
+    },
+    {
+      "sha": "bc33f3b89cfa068172f41d84a8d69422e9d67eb9",
+      "author": "Pharylon",
+      "summary": "Number controllers that share a name, and light them up when pressed (#1802)",
+      "description": "Two identical controllers had the same name everywhere, so there was no telling which one was being\nassigned or bound. Devices that share a name now get a number in the order they were connected, and\na controller's name lights up while a button on it is held, in the profile's controller list and in\nthe Add Controller list."
+    },
+    {
+      "sha": "15c6c1a63473a8109c93b19b84d0951cfd2e274c",
+      "author": "theli-ua",
+      "summary": "refactor(render): remove UberPP fork (#1782)",
+      "description": "* refactor(render): remove UberPP fork, decouple highway fade\n\nReplaces the forked UberPP.shader + CustomPostProcessData.asset with\nstock URP PostProcessData. Both renderers now point at the package\nPostProcessData (also restores TAA and screen-space lens flare shader\nreferences that the old fork predated).\n\nHighway fade (highway camera):\n- FadePass moved to AfterRendering and records two graph passes: a\n  mask into a transient R8_UNorm (BlendOp Max, ZTest Always, no depth\n  attachment), then a full-screen pass that min-blends the mask into\n  the alpha channel of the camera target (ColorMask A + BlendOp Min).\n  Result is min(sceneAlpha, max(fade)), identical to the old UberPost\n  tail, so the vocal track still overrides the highway fade.\n- Kills the persistent RFloat alpha RT and its lifecycle. Fade no\n  longer depends on post-processing being enabled.\n\nVenue (VenueCameraRenderer + VenueAlphaFix):\n- All venue post-processing (mirror UV warp, posterize, scanlines,\n  trails, alpha=1) moved from UberPost into VenueAlphaFix, which the\n  existing AfterRenderingPostProcessing pass already runs. Effects now\n  also apply when the venue camera has post-processing disabled.\n- Trails textures are a ping-pong pair: the pass samples the previous\n  frame and writes the current one, avoiding a read-write hazard that\n  merging the trails copy and venue effects into one pass would create.\n- Mirror keywords are enabled on the venue pass material instead of\n  globally; multi_compile_local keywords ignore global keyword state,\n  so wipe-direction variants never actually activated before.\n- _YargIsVenue global removed with its only consumer.\n\nMirror now runs after UberPost instead of before; bloom, vignette and\ngrain are symmetric around the mirror axis so the result is visually\nequivalent.\n\nSupersedes #1689 (abandoned: min-in-place over depth broke vocals) and\n#1693 (abandoned: venue standalone pass).\n\n* fix(render): clear the transient highway fade mask before drawing it\n\nThe fade mask was bound with AccessFlags.WriteAll, which in RenderGraph is\nWrite | Discard: the resource is documented to contain undefined data at the\nstart of the pass, so the TextureDesc's clearBuffer/clearColor never applied.\nTransient textures are recycled from the graph's pool and the mask shader uses\nBlend One One / BlendOp Max, so every frame max-blended the mask on top of\nwhatever a pooled allocation still held - including frames rendered while the\nlane scale was still settling at load.\n\nResult: the mask was a union over previous frames, slightly wider than the\nhighway and reaching further up it, so the fade cut off higher than the world\nspace fade parameters say it should. Measured at 1920x1080 with the fade band\ncollapsed to a hard edge at z = 3: the alpha cutoff sat at 0.624 of the screen\nheight instead of 0.590 (the value the per-highway projection matrices give for\nz = 3, and the value dev produced).\n\nAccessFlags.Write keeps the descriptor's clear (NativePassCompiler picks a Clear\nload action for partial writes), so the mask starts empty. Measured cutoff is\nback to 0.590 with rims pixel-identical to dev."
+    },
+    {
+      "sha": "019dbdb1cd5b970c82668f05ceaa4c95a2eb2da7",
+      "author": "polson",
+      "summary": "YARG.Core pointer update",
+      "description": "- #498: List a .mid song whose track has no end of track, and load two BEAT tracks\n- #500: Read a pro drums N 5 on the tick of an N 4 as a blue tom\n- #475: fix tuning_offset_cents caching\n- #460: Commit points when rebasing sustains\n- #503: Apply changed song updates on the first library refresh\n- #505: Fix/dropped harmony phrases\n- #507: fix(engine): make Star Power half-bar activation frame independent\n- #508: Read drum flams from note 109 and .chart N 109\n- ea800b4c: Make ENGINE_VERSION public; Add remarks to ReplayIO to update l10n keys"
+    },
+    {
+      "sha": "6dbbb21298afd3df056b0534e6909c81563604aa",
+      "author": "Supersonicboss1",
+      "summary": "Add pills showing the game version range of a replay",
+      "description": ""
+    },
+    {
+      "sha": "7a6bd874852da8a347338b21d7865de13baacbee",
+      "author": "NoxSheen",
+      "summary": "Add Circular theme support for drums (#1757)",
+      "description": "* Add Circular theme support for drums\n\nEnables the Circular theme for 4-lane and 5-lane drums (previously\nCircular only supported guitar/keys).\n\n- Wider, more noticeable button \"jump\" animation on every drum hit\n  (kick, toms, cymbals)\n- Cymbal notes now get the same hit animation toms already had\n- New kick feedback: a ring pulse effect (rear + side swooshes)\n  synced to kick hits, plus a wider kick button jump\n- Wrong-pad / wrong-timing hits (overhits) now play the same button\n  movement as a correct hit, so players get clear feedback on what\n  they pressed, but without the flame burst/particles or\n  full-brightness light-up of a real hit\n- Correct tom/cymbal/kick hits give a brief dim inner-light flash on\n  an overhit so it still reads as \"wrong\", instead of looking\n  identical to a miss\n- Toms currently use the same rectangular gem shape as cymbals. In\n  the future it could be worth adding an option to choose between\n  rectangular and circular gems for toms - the latter would require\n  adding ghost notes\n\nAll changes are gated to the Circular theme (FourLaneDrums/FiveLaneDrums\n+ Circular asset bundle check) and do not affect Rectangular or other\nthemes.\n\n* Fix per-hit button light-up regression on Rectangular theme\n\nRestore the universal per-pad inner light-up on correct tom/cymbal/kick\nhits (dev's original behavior) for Rectangular and every other\nnon-Circular theme, which had been silently dropped when\n_padToLastPressedTimeDelta was repurposed into\n_padToLastKickFlashTimeDelta for Circular's whole-kit kick flash.\n\nCircular intentionally keeps its own distinct behavior: individual\ntom/cymbal/kick hits do not light up their own button; only the\nwhole-kit kick flash does, as originally designed."
+    },
+    {
+      "sha": "5032b0b6869463bb196c9fe772e224b001766894",
+      "author": "Dansla116",
+      "summary": "Add Full-Combo Group Indicators (#1775)",
+      "description": "* Add header-level full-combo indicators\n\n* Change average color from #FAB901 to #FFE500\n\n* Change average color from #FFE500 to #FFD116"
+    },
+    {
+      "sha": "f6bc7048e148f84f487f2c189c52a9e33cd0bce5",
+      "author": "Pharylon",
+      "summary": "Fix MIDI drum hits on the bindings screen (#1799)",
+      "description": "* Fix MIDI drum hits on the bindings screen\n\nMy MIDI drum (Alesis Turbo) send it's note-on and note-off at the same time.\nIn the new binding preview, it polls the velocity once per frame, so a device\nlike mine never shows a velocity.\n\nThe preview now catches values as they arrive and holds presses shorter than\na frame on screen briefly.\n\n* Added comment on interface"
+    },
+    {
+      "sha": "a5889c08a2aa45f0346cc8d50801fd087ea5d949",
+      "author": "Pharylon",
+      "summary": "Fix for button hit count \"poisoning\" on drums (#1790)",
+      "description": "* Fix buttons that stop registering after playing drums on the same profile\n\nThe input aggregator counts, per action, how many bindings hold a button.\nAn impulse binding (drum pads) sends its presses through Pressed, which\ndoes not count, but its releases went through the counted path, so every\ndrum hit left the count of its action one lower.\n\nThe counts live as long as the profile is connected and are keyed by the\nbare action number, which game modes share: the Elite Drums kick and the\nfirst guitar fret are both 0. After drums, a profile switched to guitar\nhad frets whose count never rose above zero, so they never registered in\ngameplay (menus use another aggregator and kept working).\n\nImpulse releases are no longer counted (they were never passed on), and\na count no longer goes below zero.\n\n* A different fix for hit counting, preventing count drift by using a dictionary"
+    }
+  ]
+}
