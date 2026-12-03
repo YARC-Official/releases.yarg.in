@@ -1,0 +1,10 @@
+{
+  "commits": [
+    {
+      "sha": "52f8dac2e32d0b608eacb28a9d27315d1038d730",
+      "author": "polson",
+      "summary": "Fix MIDI not working on macOS (#1818)",
+      "description": "* Fix MIDI not working on macOS\n\n* Point Minis package at polson/Minis yarg branch"
+    }
+  ]
+}
