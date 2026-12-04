@@ -1,0 +1,46 @@
+{
+  "commits": [
+    {
+      "sha": "2208f587acc92ac1b4b00aeb8354f8daeb421c8f",
+      "author": "wyrdough",
+      "summary": "Package .yarground files with metadata and optional preview image",
+      "description": ""
+    },
+    {
+      "sha": "fbc6e96492c7417d735779ff3f475d8710302222",
+      "author": "polson",
+      "summary": "Fix music library sidebar album cover overlap",
+      "description": ""
+    },
+    {
+      "sha": "9db7f758cfb4dd619685cb7f9662a021dab4056f",
+      "author": "polson",
+      "summary": "Core pointer update for Overshell",
+      "description": ""
+    },
+    {
+      "sha": "a2628f14cb018d71f98f7b535aa39d4798fad31c",
+      "author": "polson",
+      "summary": "Overshell (#1792)",
+      "description": "* Add experimental band join screen with per-player columns\n\n* Fix band column row text, width, help bar and header title\n\n* Restyle band select screen with player cards, profile avatars and join animations\n\n* Shrink band card text only where it does not fit and center headings on the text line\n\n* New prefabs\n\n* Add shared player card prefab, instrument tier rings in band columns and shared player selection rules\n\n* Fix binding update crash when menu input changes players mid-frame and stop serializing band column modifiers\n\n* Move overshell below nav\n\n* Add overshell to main menu, card shadows, tap to leave difficulty select and block menu confirm and back while a card is open\n\n* Change colors\n\n* Fix overshell edge cases, keep seats across screens, show overshell on submenus and slide cards out before starting a song\n\n* Click to join with profile picker, animate card resizing, fit skinny cards, refit on resize and keep wheel scrolling inside cards\n\n* Add per-player settings submenu, hide overshell on more screens and fit skinny cards better\n\n* Support stepper editing, text wrapping and scroll fade in band columns\n\n* Refactor overshell polling, split band partials, add selection tests and architecture doc\n\n* Unify overshell hosting, settings catalog, column view stack, and song selection rules\n\n* Extract overshell card animation, seat tracking, and view stack helpers\n\n* Refactor overshell band select and column helpers\n\n* Extract BandSessionState from BandSelectMenu and BandColumn\n\n* Replace overshell partial classes with focused helper classes\n\n* Separate InputManager device registration from player input enabling\n\n* Rebuild overshell cards around a row model, per-card controller, and simple card view\n\n* Clean up BandSelectMenu lifecycle, join slots, and card tweens\n\n* Document BandColumnViewStack and replace overshell tuples with readonly structs\n\n* Cleanup arch\n\n* Split band strip animation, join slots, and seating into their own classes\n\n* Route band column events through the model, drop duplicate join guards, and pass song state into the band\n\n* Split band settings rows from the card controller and drop expand and ready event loops\n\n* Move the overshell into its own folder and rename Band types to Overshell\n\n* Readability pass on overshell files and player selection rules\n\n* Remove overshell architecture and join flow docs\n\n* Rename overshell identifiers for clarity and consistency\n\n* More cleanup\n\n* Improve readability and narrow visibility across overshell and menu files\n\n* Match join slots to empty seats and let card headers close submenus\n\n* Let profiles opt out of main menu control while keeping overshell access\n\n* Fix missing divider\n\n* Add menu control toggle to profiles, show avatars in card headers, center toggle labels and refit cards on resize\n\n* Use square sprite helper for profile row avatars\n\n* Remove unused editor tests from overshell branch\n\n* Remove unused CardGradient sprite and disabled Gradient object\n\n* Rename Band prefabs to Overshell\n\n* Move Overshell prefabs to Menu/Overshell folder\n\n* Remove unnecessary inline comments and include staged overshell updates\n\n* More cleanup\n\n* Add options to no-instrument cards, fix join slot swap, unselectable titles, and drop out card layering\n\n* Seat overshell columns before auto-selecting instruments\n\n* Add skip this song and change profile\n\n* Simplify overshell menus and move bots to profile submenu\n\n* Cleanup\n\n* More cleanup\n\n* Route overshell card intents straight to the session and shift cards once per layout change\n\n* Seat overshell cards in one session-driven sync keyed by the kind of column change\n\n* Let the overshell session own the in-use profile picker column\n\n* Start the song from the overshell sync instead of polling a pending flag\n\n* Let the overshell session cancel joins and close the profile picker when hiding\n\n* Keep the overshell back-focus key on the returned screen instead of having cards clear it\n\n* Reset overshell column readiness through one model method\n\n* Remove the unused overshell instrument list helper\n\n* Let the overshell session decide which profiles a card can pick\n\n* Split the overshell profile switch out of choosing a join profile\n\n* Track overshell column ready and fold state in one enum\n\n* Flatten the everywhere overshell input intercept\n\n* Split overshell strip sync into card creation and seat ordering\n\n* More cleanup\n\n* More cleanup\n\n* Cleanup\n\n* Refactor\n\n* Cleanup\n\n* More cleanup\n\n* Simplify overshell architecture and remove redundant wrapper layers\n\n* Trim dead selection rules, merge card row models, and derive overshell card lock state\n\n* Let the overshell strip position cards itself and move row and card setup into prefabs\n\n* Fold the overshell profile picker into the joining seat flow and rebuild setting options from the card screen\n\n* Build adjustment summaries from line lists and drop the redundant card row avatar flag\n\n* Let overshell cards read their max height from the strip and filter choosable profiles directly\n\n* Make the overshell a scene object owned by MenuManager and serialize card layout references in the prefab\n\n* Let the overshell strip refit itself on resize, wire join slots in the prefab, and size cards from their own rect\n\n* Hide hidden left/right entries in the help bar and route overshell left/right through its scheme\n\n* More cleanup\n\n* More cleanup\n\n* More cleanup\n\n* Remove stray conflict marker from MusicLibraryMenu prefab"
+    },
+    {
+      "sha": "d9512332ff07bbf7274133691e5685687be7b673",
+      "author": "wyrdough",
+      "summary": "Add content package foundation, unified .yargchar loader, and rework character export",
+      "description": ""
+    },
+    {
+      "sha": "5a9b49204525932da6e24b06a92e856a3b8a9327",
+      "author": "Supersonicboss1",
+      "summary": "Update localisation keys for new engine version",
+      "description": ""
+    },
+    {
+      "sha": "621668043e6976d72efe23e793337fc81853a644",
+      "author": "wyrdough",
+      "summary": "Refactor music library popup, fix practice mode localization",
+      "description": ""
+    }
+  ]
+}
