@@ -1,0 +1,40 @@
+{
+  "commits": [
+    {
+      "sha": "b98e3c864ba6a840704df45e146f29a4aed52146",
+      "author": "polson",
+      "summary": "Core pointer update for Party Vocals",
+      "description": ""
+    },
+    {
+      "sha": "e52baa7815176eb2a532da4ca3fb1651ff9a87c2",
+      "author": "XaiaX",
+      "summary": "Feat/party vocals multimic (#1756)",
+      "description": "* feat(vocals): add per-part harmony meters for Free Harmonies\n\n* Add Party Vocals profiles with multiple microphones\n\n* Show difficulty tiers in Party Vocals instrument selection\n\n* Cover all charted parts with Party Vocals bots\n\n* Use configured vocal track colors for harmony meters\n\n* Refresh harmony meters from current vocal part colors\n\n* Keep harmony meter rims subtly tinted by part color\n\n* Distinguish same-name microphone endpoints in vocal profile bindings\n\n* Use multi-mic sessions for the Vocals profile and preserve replay playback\n\n* Keep song titles clear of vocal startup needles and pin scoring fix\n\n---------\n\nCo-authored-by: polson <302882+polson@users.noreply.github.com>"
+    },
+    {
+      "sha": "8ec2a9a98d4665b2855d04a143378cb395be81e9",
+      "author": "polson",
+      "summary": "YARG.Core pointer update",
+      "description": "- #519: Use correct diff maps for DTA (trainlos)\n- #517: Fix Elite Drums chords dropping notes (trainlos)\n- #513: Add six-fret extended sustain tests (polson)\n- #504: Cache chart modified time at scan instead of reading it from disk (taynaron)\n- #518: Show Beginner for 6F midi songs (trainlos)"
+    },
+    {
+      "sha": "a07f80bd7d8025e78938c9319977fcf80d085957",
+      "author": "polson",
+      "summary": "Update Minis to ignore polyphonic aftertouch messages (#1822)",
+      "description": ""
+    },
+    {
+      "sha": "35219cc48d05f09dadd1833356d21c77cbd6754a",
+      "author": "XaiaX",
+      "summary": "Fix cymbal stem muting on Standard drums (#1808)",
+      "description": ""
+    },
+    {
+      "sha": "bba314ece9b3cab4c44dd599681570b709738d98",
+      "author": "wyrdough",
+      "summary": "Make VRMCharacter animation reset opt-in",
+      "description": ""
+    }
+  ]
+}
