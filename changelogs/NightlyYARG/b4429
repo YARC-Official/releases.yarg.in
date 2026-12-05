@@ -1,0 +1,76 @@
+{
+  "commits": [
+    {
+      "sha": "b5123c3b5313672216da11a877cc3df9e13c4d14",
+      "author": "wyrdough",
+      "summary": "Add .yarginst custom instruments and an instrument select menu",
+      "description": ""
+    },
+    {
+      "sha": "a3d7024b591e1a9d8dad101df679279c9da0f8e4",
+      "author": "wyrdough",
+      "summary": "Add default bass and guitar models",
+      "description": "- Bass by Richerworld licensed under CC BY 4.0\n- Guitar by JohnsonMartin licensed under CC BY 4.0"
+    },
+    {
+      "sha": "431079eee9e0249f26b71144577b25d73f2335f0",
+      "author": "wyrdough",
+      "summary": "Compute the default instrument mount offset in the character frame",
+      "description": ""
+    },
+    {
+      "sha": "164738dcc000dac6331d515e9edb1013f051fd7d",
+      "author": "wyrdough",
+      "summary": "Support wrapper prefabs with a nested character in assembly and authoring",
+      "description": ""
+    },
+    {
+      "sha": "89e5f0e1e222db6259a6ce3b84bc7e9d51f5f2bc",
+      "author": "wyrdough",
+      "summary": "Add Edit Mode ghost preview to the anchor authoring window",
+      "description": ""
+    },
+    {
+      "sha": "0f304920978a2ea145e3844d96a9d5b7f659aa20",
+      "author": "wyrdough",
+      "summary": "Add Play Mode anchor authoring tooling and character attach-point inspector",
+      "description": ""
+    },
+    {
+      "sha": "035bf0bc474b7b26b70b97013368ba81258bf0f1",
+      "author": "wyrdough",
+      "summary": "Add role-agnostic custom characters with runtime IK, attach points, and reach scaling",
+      "description": ""
+    },
+    {
+      "sha": "0b2bd378a6478d6d70e73e9c249bd3319273f87a",
+      "author": "Supersonicboss1",
+      "summary": "Mention Crowdin and CONTRIBUTING.md in the readme",
+      "description": "- Also fix bsky link"
+    },
+    {
+      "sha": "687fc6f00e4fd0e9ef49921ffa45b8334f18e252",
+      "author": "polson",
+      "summary": "Keep the join slot where a player drops out of the overshell",
+      "description": ""
+    },
+    {
+      "sha": "3cd7dfe053f78ff67bb97d17eff5198bfa42ba60",
+      "author": "polson",
+      "summary": "Fix overshell issues in difficulty select (#1821)",
+      "description": "* Improve overshell join slots, profile picker stability, and instrument messages\n\n* Move unplayable instrument message logic into PlayerSelectionRules\n\n* Simplify GetNoPlayableInstrumentsText in PlayerSelectionRules\n\n* Remove unreachable vocals conflict message check\n\n* Restore loading text, reorder overshell settings, and enable overshell on remaining menus\n\n* Release controllers on drop-out and keep overshell-borrowed devices session-only\n\n* Join MIDI ports once by channel and hide redundant All Channels devices\n\n* Keep pending joins on overshell cards and wire the card prefab by type"
+    },
+    {
+      "sha": "f2627ba51f610c44450dc5d51c10b158fc8c4112",
+      "author": "Supersonicboss1",
+      "summary": "Animate between overshell submenus",
+      "description": ""
+    },
+    {
+      "sha": "890b57241ebc21462ff969817f0d155f6231d1b2",
+      "author": "Dansla116",
+      "summary": "Overshell UI Adjustments (#1820)",
+      "description": ""
+    }
+  ]
+}
