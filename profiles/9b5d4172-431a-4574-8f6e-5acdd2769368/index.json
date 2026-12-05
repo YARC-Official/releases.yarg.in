@@ -1,0 +1,119 @@
+{
+  "type": "setlist",
+  "uuid": "9b5d4172-431a-4574-8f6e-5acdd2769368",
+  "metadata": {
+    "name": "Christmas Keys 3",
+    "description": "Our third annual pack of public domain Christmas classics!",
+    "iconUrl": "@/icons/SetlistKeys.png",
+    "bannerBackUrl": "@/banners/SetlistKeysChristmas.png",
+    "initialRelease": "2026-12-05T01:48:13.418295Z",
+    "newsCategory": "setlist_official",
+    "links": {
+      "youtube": {
+        "name": "Setlist Trailers",
+        "url": "https://www.youtube.com/@YARGGame/videos"
+      }
+    },
+    "songs": [
+      {
+        "title": "Hark! The Herald Angels Sing",
+        "artist": "Charles Wesley",
+        "length": 58942,
+        "releaseDate": "2026-12-04T00:00:00.000Z"
+      },
+      {
+        "title": "O Tannenbaum",
+        "artist": "Ernst Ansch\u00FCtz",
+        "length": 31875,
+        "releaseDate": "2026-12-04T00:00:00.000Z"
+      },
+      {
+        "title": "We Three Kings",
+        "artist": "John Henry Hopkins Jr.",
+        "length": 34800,
+        "releaseDate": "2026-12-04T00:00:00.000Z"
+      },
+      {
+        "title": "The Holly and the Ivy",
+        "artist": "Mary Clayton",
+        "length": 29217,
+        "releaseDate": "2026-12-04T00:00:00.000Z"
+      },
+      {
+        "title": "March of the Toy Soldiers",
+        "artist": "Pyotr Ilyich Tchaikovsky",
+        "length": 151666,
+        "releaseDate": "2026-12-04T00:00:00.000Z"
+      },
+      {
+        "title": "God Rest Ye Merry, Gentlemen",
+        "artist": "William Sandys",
+        "length": 38796,
+        "releaseDate": "2026-12-04T00:00:00.000Z"
+      }
+    ],
+    "credits": [
+      {
+        "name": "Dai",
+        "url": "https://youtube.com/@daijyoubs1319"
+      },
+      {
+        "name": "frickitickitavi",
+        "url": "https://www.youtube.com/@fricksfrickincharts"
+      },
+      {
+        "name": "grishhung",
+        "url": "https://youtube.com/@grishhung2828"
+      },
+      {
+        "name": "Hubbubble",
+        "url": "https://youtube.com/@hubbubble6856"
+      },
+      {
+        "name": "ItzSynth",
+        "url": "https://youtube.com/@SynthesizeTime"
+      },
+      {
+        "name": "Miscellany",
+        "url": ""
+      },
+      {
+        "name": "Rulas",
+        "url": "https://youtube.com/@Rulas025"
+      },
+      {
+        "name": "Spachi",
+        "url": "https://www.youtube.com/channel/UCQpGzrCzoaiQ4wlV9pTzs5g"
+      },
+      {
+        "name": "WalterRalts",
+        "url": "https://youtube.com/@WalterRalts"
+      }
+    ],
+    "localeOverrides": {},
+    "badge": "Official"
+  },
+  "version": {
+    "type": "embedded",
+    "version": {
+      "uuid": "fade8a0b-f173-4fce-bae3-5e5e807f801f",
+      "tag": "christmas_keys_3-2026-12-04-0",
+      "release": "2026-12-05T01:48:13.418295Z",
+      "content": [
+        {
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ],
+          "files": [
+            {
+              "url": "https://github.com/YARC-Official/Official-Setlist-Public/releases/download/christmas_keys_3-2026-12-04-0/christmas_keys_3-0.7z",
+              "fileType": "encrypted"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

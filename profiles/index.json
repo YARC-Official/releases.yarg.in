@@ -9,7 +9,7 @@
     "previewUrl": "https://www.youtube.com/watch?v=AbjyQ3jEtrs",
     "localeOverrides": {}
   },
-  "lastUpdated": "2026-10-02T23:13:38.0422894Z",
+  "lastUpdated": "2026-12-05T01:48:13.418295Z",
   "profiles": [
     {
       "uuid": "2d78800c-1397-496a-83c1-50759607999a",
@@ -624,6 +624,17 @@
       "name": "Children\u0027s Keys Pack 3",
       "iconUrl": "@/icons/SetlistKeys.png",
       "bannerUrl": "@/banners/SetlistKeys.png",
+      "localeOverrides": {}
+    },
+    {
+      "uuid": "9b5d4172-431a-4574-8f6e-5acdd2769368",
+      "type": "setlist",
+      "category": "official_setlist",
+      "url": "https://releases.yarg.in/profiles/9b5d4172-431a-4574-8f6e-5acdd2769368/",
+      "release": "2026-12-05T01:48:13.418295Z",
+      "name": "Christmas Keys 3",
+      "iconUrl": "@/icons/SetlistKeys.png",
+      "bannerUrl": "@/banners/SetlistKeysChristmas.png",
       "localeOverrides": {}
     }
   ]
