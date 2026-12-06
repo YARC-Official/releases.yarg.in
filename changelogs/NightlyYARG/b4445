@@ -1,0 +1,76 @@
+{
+  "commits": [
+    {
+      "sha": "5675047ca5169dbbcfe4d7c5d9faf9f2abcd6c59",
+      "author": "Frickitickitavi",
+      "summary": "Add dummy controller warning (#1825)",
+      "description": ""
+    },
+    {
+      "sha": "d09043347216e842929555697c1105775475a3f8",
+      "author": "polson",
+      "summary": "Disable Quick Bind on locked shared binding sets (#1811)",
+      "description": "* Disable Quick Bind on locked shared binding sets\n\n* Update binding lock state before building bind rows"
+    },
+    {
+      "sha": "55ea3acb6addc12496061634365b957dd5ba1c15",
+      "author": "polson",
+      "summary": "Make drum pads respect debounce (#1809)",
+      "description": "* Improve button and impulse debounce timer handling\n\n* Debounce drum presses against the last press\n\n* Simplify runtime button and impulse debounce flow\n\n* Use DebounceTimer for the impulse press cooldown"
+    },
+    {
+      "sha": "eb7b487999b378ec3fc2f4d7603394553d9cb610",
+      "author": "polson",
+      "summary": "Fix song audio randomly cutting out (#1826)",
+      "description": "* Keep the song read-ahead worker from sleeping through a missed refill wake-up\n\n* Signal the read-ahead worker on every callback while the buffer is low\n\n* Rebuild native audio plugins for the read-ahead wake-up fix\n\n* Retry failed song decoder reads and tighten read-ahead consumer shutdown\n\n* Rebuild native audio plugins for decoder retry and consumer shutdown fixes"
+    },
+    {
+      "sha": "1485d77215bc72defb7590330bab779ba6fcb740",
+      "author": "taynaron",
+      "summary": "Sync background video to the song (#1767)",
+      "description": "Drive the video off VisualTime; detect seek landing with libVLC's\nwatch_time; park the video at pause and on its first frame; seek at\nrate 1; aim a constant pipeline lead; letterbox; stop or fade at the\nvideo's end; fix looping. Pass low-latency decoder options, including\nfixes for the VP9 seek deadlock and AV1 frame drops.\n\nThe video_loop = 0 handling this branch had is superseded by #1807\n(and the sub-25 ms video_start_time freeze fix by #1806); both are\ncarried over into BackgroundVideoController, which now owns the\nloop/start-time logic BackgroundManager.OnVideoPrepared had.\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>"
+    },
+    {
+      "sha": "34c07cee643edf197d1a70ce41dcc86f9c452a69",
+      "author": "Supersonicboss1",
+      "summary": "Rename color profile harmonies",
+      "description": ""
+    },
+    {
+      "sha": "01bd3132a71eff6489af65d9e4ec543d3cfe0be0",
+      "author": "Supersonicboss1",
+      "summary": "Core pointer update for bot fix",
+      "description": ""
+    },
+    {
+      "sha": "378aa9753d06c9f01ce63d70669f8590c5943f05",
+      "author": "Supersonicboss1",
+      "summary": "Lerp vocal meters faster",
+      "description": ""
+    },
+    {
+      "sha": "1a4a8034c1d9b44f416473e1b6b6edd2c9e42665",
+      "author": "Supersonicboss1",
+      "summary": "Sort native instruments first in the list",
+      "description": ""
+    },
+    {
+      "sha": "116f52a10c78cfb5c25443f0d153d5c4ff54810e",
+      "author": "Supersonicboss1",
+      "summary": "Fix non-native instrument labelling",
+      "description": ""
+    },
+    {
+      "sha": "35282876b828d4f96d17fc3e4f4beb489d15bb29",
+      "author": "Supersonicboss1",
+      "summary": "Unhide similar instruments on difficulty select menu",
+      "description": ""
+    },
+    {
+      "sha": "7a5a22ea7d7c98559f2c4415adad55ca94cae9da",
+      "author": "Supersonicboss1",
+      "summary": "Update localization for new replay/engine versions",
+      "description": ""
+    }
+  ]
+}
