@@ -1,0 +1,16 @@
+{
+  "commits": [
+    {
+      "sha": "5071dc9e43e0308e2f91fee84cc4992cb7b7d42f",
+      "author": "polson",
+      "summary": "Keep tap-to-add active for first listening card and prompt only blocked players",
+      "description": ""
+    },
+    {
+      "sha": "3fdb0547b2fa925375fdf0d5ba73328305c442cf",
+      "author": "polson",
+      "summary": "Add in mic handling to overshell (#1823)",
+      "description": "* Add inline mic setup to the Overshell Microphones screen\n\n* Cleanup\n\n* Protect held mics with double tap and Ready, gray out Ready without a mic, and refresh mic screens on hotplug\n\n* Split ToggleReady into ready and unready branches and drop the controller listening wrapper\n\n* Remove sharing-taps mic prompt and fix sibling channel steal\n\n* Remove double-tap prompt and show short message when player has no mic actions"
+    }
+  ]
+}
