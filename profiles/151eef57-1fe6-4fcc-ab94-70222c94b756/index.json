@@ -102,9 +102,9 @@
   "version": {
     "type": "embedded",
     "version": {
-      "uuid": "36c2c683-5f27-4866-95f2-53c166198ce4",
-      "tag": "classical_keys_3-2026-10-02-0",
-      "release": "2026-10-02T23:09:18.5225119Z",
+      "uuid": "5fb5fbf9-565c-425c-8d46-a5c3737c2960",
+      "tag": "classical_keys_3-2026-12-06-0",
+      "release": "2026-12-06T15:01:44.2969892Z",
       "content": [
         {
           "platforms": [
@@ -114,7 +114,7 @@
           ],
           "files": [
             {
-              "url": "https://github.com/YARC-Official/Official-Setlist-Public/releases/download/classical_keys_3-2026-10-02-0/classical_keys_3-0.7z",
+              "url": "https://github.com/YARC-Official/Official-Setlist-Public/releases/download/classical_keys_3-2026-12-06-0/classical_keys_3-0.7z",
               "fileType": "encrypted"
             }
           ]
