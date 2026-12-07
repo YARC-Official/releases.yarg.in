@@ -1,0 +1,10 @@
+{
+  "commits": [
+    {
+      "sha": "26a14136c09c9cfb45be57dd9a6b7911ad2a8051",
+      "author": "polson",
+      "summary": "Fix input capture and Close button when binding generic controllers (#1827)",
+      "description": ""
+    }
+  ]
+}
