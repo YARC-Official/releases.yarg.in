@@ -1,0 +1,34 @@
+{
+  "commits": [
+    {
+      "sha": "46c19b0bfc9b53f78fdcce52ab2ab22d64ba7a74",
+      "author": "polson",
+      "summary": "Keep the venue in the gameplay scene so quitting mid-load can't leak it into the menu (#1831)",
+      "description": ""
+    },
+    {
+      "sha": "ebab453605d601e29547f12454e1cd27dab34a95",
+      "author": "polson",
+      "summary": "Fix settings not saving when settings.json can't be read (#1830)",
+      "description": "* Back up an unreadable settings file and keep saving instead of silently discarding every settings change\n\n* Move settings file handling into SettingsFile and rename the atomic writer to AtomicDataFile\n\n* Shorten the settings warning toasts so the first-run dialog doesn't hide them"
+    },
+    {
+      "sha": "f9553977c6e3f8aba39cf6ffd68676d017900c32",
+      "author": "polson",
+      "summary": "Remove song read-ahead summary log that spams the loading screen (#1832)",
+      "description": ""
+    },
+    {
+      "sha": "e1bee1cfa54819b2661d6d52ded15b66aa667965",
+      "author": "wyrdough",
+      "summary": "Add spacer component for menus to accomodate overshell state",
+      "description": ""
+    },
+    {
+      "sha": "937eceaf9daa4cd30d8e1bd92d27813e56e1f7ce",
+      "author": "wyrdough",
+      "summary": "Fix navbar ordering in instrument and venue select menus",
+      "description": ""
+    }
+  ]
+}
