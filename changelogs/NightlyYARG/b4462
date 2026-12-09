@@ -1,0 +1,28 @@
+{
+  "commits": [
+    {
+      "sha": "3a2eec83c103738c9ecb6752d59bcc776df0a1e4",
+      "author": "wyrdough",
+      "summary": "Use menu background for instrument preview",
+      "description": ""
+    },
+    {
+      "sha": "984cb5950454d4896d4b801b975389d43c18fd5a",
+      "author": "wyrdough",
+      "summary": "Disable troublesome search bar components by default",
+      "description": ""
+    },
+    {
+      "sha": "3ba6dbe6e0ebbf0c39e4188d0610d8bf9ac42882",
+      "author": "wyrdough",
+      "summary": "Wait to fade in venue until after character resolution is complete",
+      "description": ""
+    },
+    {
+      "sha": "34065c65806c25d05ff48758f7ec5b7a2622ca05",
+      "author": "Supersonicboss1",
+      "summary": "Fix lipsync assignment behavior to match RB",
+      "description": "- Specifically, when there is a missing lipsync part (e.g. part2 and part4, no part3)"
+    }
+  ]
+}
