@@ -1,0 +1,22 @@
+{
+  "commits": [
+    {
+      "sha": "fb7e6a2008c9cc976900f6716a0aa7ca76ddc65e",
+      "author": "Dansla116",
+      "summary": "Improve Percent, Score, Stars display in Music Library (#1812)",
+      "description": "* Improve Percent, Score, Stars display in Music Library\n\n* fix settings migration/saving\n\n* Make Sort By Percentage/Score use the same logic for Display Best Play By Percentage/Score"
+    },
+    {
+      "sha": "3cf31f0262ff9fc8029c962f0c1c1aaf7efe1044",
+      "author": "polson",
+      "summary": "Keep chipmunk pitch tied to song speed during sync corrections (#1833)",
+      "description": ""
+    },
+    {
+      "sha": "3f468a0e146559be4e74fc348c8226a688d24431",
+      "author": "polson",
+      "summary": "Only offer vocal parts to players already in vocals mode (#1834)",
+      "description": "* Show the missing controller warning when the overshell only offers vocals\n\n* Only offer vocal parts to players already in vocals input mode\n\n* Open microphone setup before vocal chart selection and list Solo first"
+    }
+  ]
+}
