@@ -1,0 +1,52 @@
+{
+  "commits": [
+    {
+      "sha": "4b5c53079d03377e94d3a16dcc32e9b7a9e22a97",
+      "author": "polson",
+      "summary": "Fix vocals scores showing as harmonies and missing from the library (#1828)",
+      "description": "* Show solo vocal scores as Vocals and migrate legacy vocal scores into the unified category\n\n* Store every vocal score category as a chart selection and drop the source fallback\n\n* Classify Free Harmonies scores by song, restore the chart selection guard and update the vocal score acceptance test"
+    },
+    {
+      "sha": "7265b8ca34da3a86fecbeecc5f34568f34715ece",
+      "author": "polson",
+      "summary": "Use a MIDI kit's All Channels device by default (#1841)",
+      "description": "* Show a MIDI port's All Channels device in Add Controller before any channel has sent input\n\n* Stop Add Controller offering a MIDI kit's channel devices to a player who has its All Channels device, and the reverse\n\n* Join MIDI ports on All Channels and always list both All Channels and channel devices in Add Controller"
+    },
+    {
+      "sha": "d5bf4a01d3ced6f939cfbc41239bb406cb391095",
+      "author": "polson",
+      "summary": "Fix the default ride note and add cymbal rim notes for Alesis Nitro kits, and bind the main ride note for General MIDI kits (#1842)",
+      "description": ""
+    },
+    {
+      "sha": "b14930eefeda73dd547cf8fef30815e6bc6cf6ae",
+      "author": "polson",
+      "summary": "Core pointer update for overshell tweaks",
+      "description": ""
+    },
+    {
+      "sha": "f6892689a548794a27dfe30feb435949503da8c2",
+      "author": "polson",
+      "summary": "Only open the overshell instrument picker when there's a part to pick, and start controller-less click joins on vocals (#1840)",
+      "description": "* Send the overshell card back to the instrument picker when an input mode change leaves no playable instrument\n\n* Don't color a joining card's placeholder profile as already chosen\n\n* Start controller-less click joins on vocals and show why a card can't ready instead of an empty instrument picker\n\n* Hide a card's Instrument and Difficulty rows when the song has nothing it can pick\n\n* Mute mics while the Microphones screen meters them and show that it is listening for taps\n\n* Center the overshell card's header icon with the player name\n\n* Move the overshell card's Position row into Settings\n\n* Add an Overshell Control profile toggle that stops a profile's controllers from opening its overshell outside song selection\n\n* Move Lefty Flip to the top of the overshell card's Settings and out of Adjustments\n\n* Apply Overshell Control on song selection too\n\n* Keep Lefty Flip in the non-overshell difficulty select's Accessibility page\n\n* Restore the non-overshell difficulty select's Accessibility check\n\n* Simplify overshell instrument picking and let the session report navigation outcomes\n\n* Center overshell toggle labels consistently per card\n\n* Report the real BASS error when microphone recording fails\n\n* Show No microphones on the card instead of 0 connected\n\n* Only show the connected microphone count on the overshell card\n\n* Cleanup"
+    },
+    {
+      "sha": "43d3d222402bbfd74db4496ec74137c7594f6653",
+      "author": "Supersonicboss1",
+      "summary": "actually like. include all the files. you know?",
+      "description": "for auto-position Closeup Guitar and Closeup Bass cameras"
+    },
+    {
+      "sha": "83870432f8cfca5eec5b93d915867af8a425739e",
+      "author": "Supersonicboss1",
+      "summary": "auto-position Closeup Guitar and Closeup Bass cameras",
+      "description": ""
+    },
+    {
+      "sha": "4f88ed0f10474d9174aa8c866f386a7e02b3cbd2",
+      "author": "Supersonicboss1",
+      "summary": "remove spammy logs I forgot about in CharacterManager",
+      "description": ""
+    }
+  ]
+}
