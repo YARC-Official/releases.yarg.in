@@ -1,0 +1,16 @@
+{
+  "commits": [
+    {
+      "sha": "6eeb988a58fa815ee35b2fa282892e23628e9bfa",
+      "author": "polson",
+      "summary": "Keep a delayed background video hidden until it starts (#1847)",
+      "description": ""
+    },
+    {
+      "sha": "de6a59568378e1b2e6b67b77ce9a8061f3769e61",
+      "author": "polson",
+      "summary": "Fix confusing Overshell joins and profile swaps (#1848)",
+      "description": "* Start with no players seated and stop profile swaps from opening stray Overshell drawers\n\n* Keep reconnecting profiles at launch when the Overshell is off"
+    }
+  ]
+}
