@@ -1,0 +1,46 @@
+{
+  "commits": [
+    {
+      "sha": "6258e01adfdb567e0e172814189a828da998e253",
+      "author": "polson",
+      "summary": "Respect video pixel aspect ratio in background videos (#1855)",
+      "description": "* Respect video pixel aspect ratio when fitting background videos\n\n* Simplify display aspect fitting in video player\n\n* Simplify video display aspect calculation and player guards"
+    },
+    {
+      "sha": "4dbf49e1ab3d059864aab7b9de5d2cd21fc0e315",
+      "author": "polson",
+      "summary": "Make overshell mic removal, bots row and add tab clearer (#1854)",
+      "description": "* Make overshell mic removal, bots row and add tab clearer\n\n* Group overshell track settings under a Highway screen"
+    },
+    {
+      "sha": "8af809a4e83df06b6240fea98effeb74f6a30161",
+      "author": "polson",
+      "summary": "Add activity feedback to overshell cards (#1853)",
+      "description": "* Show the spare overshell seat as a small add tab once the band has four players\n\n* Slide a dropped overshell card out before the others widen and the add tab rises\n\n* Match the help bar's right padding to its left\n\n* Drop method and inline comments from the overshell add tab changes\n\n* Measure overshell seats in one pass and move the add tab label into the prefab\n\n* Measure overshell seats once per sync and type the add tab label\n\n* Show controller and microphone activity on overshell cards\n\n* Color overshell card borders per player with a seat default and a profile choice\n\n* Default overshell card borders to blue and show color swatches in the border color picker\n\n* Clean up overshell activity feedback and border color code\n\n* Clean up overshell activity input and card lit state\n\n* Drop profiles start out blue from border color tooltip\n\n* Clean up card activity input listening and holds\n\n* Drive card activity holds off button down and up"
+    },
+    {
+      "sha": "a284e03824934c1f8fa3141be55bf8427cb5454c",
+      "author": "polson",
+      "summary": "Show Overshell mic and vocal chart errors in red on their card rows (#1852)",
+      "description": ""
+    },
+    {
+      "sha": "3b4a090875d51264b287e434c49a75c6130e7f62",
+      "author": "polson",
+      "summary": "Show a small add tab for the spare overshell seat with four players (#1851)",
+      "description": "* Show the spare overshell seat as a small add tab once the band has four players\n\n* Slide a dropped overshell card out before the others widen and the add tab rises\n\n* Match the help bar's right padding to its left\n\n* Drop method and inline comments from the overshell add tab changes\n\n* Measure overshell seats in one pass and move the add tab label into the prefab\n\n* Measure overshell seats once per sync and type the add tab label"
+    },
+    {
+      "sha": "2d8b12fc9f99e133c70198e260fa47d09f61288a",
+      "author": "polson",
+      "summary": "Rejoin a reconnected controller to the profile it was on (#1850)",
+      "description": "* Rejoin a reconnected controller to the profile it was on before it disconnected\n\n* Keep an unplugged joining controller on its card through a profile swap and shorten the reconnect names\n\n* Tidy the reconnect join helpers and shorten LiveJoinDevice to LiveDevice\n\n* Tidy the reconnect join helpers and drop the unreachable defensive checks"
+    },
+    {
+      "sha": "d6595c09240809c477c70448e84c59601085b5ea",
+      "author": "polson",
+      "summary": "Let players ignore copied controllers from the Overshell (#1849)",
+      "description": "* Stop controllers that copy another device from opening extra Overshell slots\n\n* Leave MIDI ports out of mirrored device detection\n\n* Ignore join presses that land at the same moment as another device's press\n\n* Simplify mirrored device detection and how the Overshell drops copies\n\n* Only filter mirrored device presses for the Overshell\n\n* Replace mirrored device detection with skipping joins pressed at the same moment as a playing device\n\n* Check controllers that join at the same moment as another for being copies before giving them a profile picker\n\n* Avoid a per-frame allocation when checking pending joins for unsettled presses\n\n* Make the copied device detector easier to follow and rename JudgeCopyChecks to ResolveDetectingCards\n\n* Wait for a confirmed controller to go quiet before showing its profile picker\n\n* Replace copied device detection with an Ignore This Device option on the Overshell and an Ignored Devices settings tab\n\n* Ignore a device with one press and confirm it with a toast\n\n* Show ignored devices as toggle rows in settings instead of buttons\n\n* Shorten ignored device toast and clean up ignore flow"
+    }
+  ]
+}
