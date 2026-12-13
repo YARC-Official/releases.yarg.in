@@ -1,0 +1,22 @@
+{
+  "commits": [
+    {
+      "sha": "a4a782fc988bdda53938b8efb1df395bf8154c7f",
+      "author": "Pharylon",
+      "summary": "Change the Select button icon to a star (#1863)",
+      "description": "Changing the select button icon. Since it activates Star Power, this is more immediately clear to the user. Consulted with Hubbubble on the change already."
+    },
+    {
+      "sha": "943c00487ee89d56b30f9967c3fb93c4d589916e",
+      "author": "Pharylon",
+      "summary": "Fix default binding duplicates (#1864)",
+      "description": "* Fix the six-fret default menu bindings for Left and Right\n\nMenu Left and Menu Right were built from the Up and Down templates, so\nthe set held two Up and two Down bindings and attaching a six-fret\nguitar threw \"A binding already exists\".\n\n* Fix the gamepad's default five-lane keys Open binding\n\nOpen was built from the Green template, so the set held two Green\nbindings and no Open one, and starting a keys song with a gamepad threw\n\"A binding already exists\" before the player's inputs were set up.\n\n* Test that the default binding sets bind each action once\n\nChecks every built-in binding set and action template: each binding is\nfiled under its own action, and no key or action repeats (which makes\nRuntimeBindingSet.Add throw)."
+    },
+    {
+      "sha": "846e37e0e6c3d12aebcadc7198c5a03022afd446",
+      "author": "polson",
+      "summary": "Stop preset file watcher echoes from resetting career editing (#1856)",
+      "description": ""
+    }
+  ]
+}
