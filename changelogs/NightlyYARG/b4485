@@ -1,0 +1,22 @@
+{
+  "commits": [
+    {
+      "sha": "0143e935e1eab295e166339486d433edb8fb1c9b",
+      "author": "trainlos",
+      "summary": "Add default menu orange bind for PK (#1866)",
+      "description": ""
+    },
+    {
+      "sha": "c83451ba246939e01689f63b7949fe767541c98d",
+      "author": "polson",
+      "summary": "Stop the overshell from creating profiles (#1867)",
+      "description": "* Stop overshell creating profiles when players join or steal profiles\n\n* Simplify overshell joining code"
+    },
+    {
+      "sha": "17aca688886f2cf31c13555c3ccaead7410d00d2",
+      "author": "Supersonicboss1",
+      "summary": "Update contributing guidelines with new rule for AI prose and some clarifications",
+      "description": ""
+    }
+  ]
+}
