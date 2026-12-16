@@ -1,0 +1,40 @@
+{
+  "commits": [
+    {
+      "sha": "30693db9c408c62d3f8141c3a3f097e73a67758d",
+      "author": "polson",
+      "summary": "Core pointer update for async mic open",
+      "description": ""
+    },
+    {
+      "sha": "ae033062e0c4df98f881c05ae2e0260672633ddd",
+      "author": "polson",
+      "summary": "Always show the overshell (#1870)",
+      "description": "* Always show the Overshell and remove its setting\n\n* Refactor overshell\n\n* Stop repeating microphone creation failure errors for the same device\n\n* Derive mic glow, loudness, inset rect and strip canvas instead of storing them\n\n* More refactoring\n\n* Stop sending vocals players to microphone setup unless they open the Microphones row\n\n* Remove overshell refactor inventory doc\n\n* More cleanup\n\n* More cleanup\n\n* More cleanup\n\n* Refactor Overshell to the Part C design and add its recreation spec\n\n* Complete the Overshell Part C refactor with builders presenters and mic contracts\n\n* Refactor Overshell session surface toward spec Part C\n\n* Give each overshell row action a factory that carries exactly its payload\n\n* Refactor Overshell to the Part C design and add its recreation spec\n\n* Fix overshell bugs found in bug hunt\n\n* Refactor Overshell to the regenerated spec with view-owned selection, seating and strip input split out\n\n* More cleanup\n\n* Fix overshell row heights, profile swaps and join animation pops by building fresh rows and starting arrivals after the redraw frame\n\n* Cleanup\n\n* Update the overshell spec for hiding disconnected mics\n\n* Open saved microphones on a background thread so joining doesn't freeze the menu\n\n* Pre-build one overshell card when the strip opens so the first join isn't slow\n\n* Make overshell rejoins guess the right profile and seat, confirm profile takes, hand tapped mics back on drop-out, and cache avatar thumbnails\n\n* Center the overshell take prompt on the card like the other profile names\n\n* Let blocked overshell players sit out a song instead of dropping out, and put chart notes on their own line\n\n* Make overshell Sit Out orange and keep the card shrink animation running when a mic finishes opening mid-shrink"
+    },
+    {
+      "sha": "0dd3f3501f1b662d6bc05d256e3830793fc98374",
+      "author": "polson",
+      "summary": "Count every 5-lane keys press, even while another key of that color is held (#1873)",
+      "description": "* Register every 5-lane keys press even when another key of the same color is held\n\n* Reword the retrigger binding comment in plain English"
+    },
+    {
+      "sha": "9e41835db67bb2e758db1343ae0ba960361544e2",
+      "author": "MarcoPNS",
+      "summary": "fix: xone rb4 instruments disconnecting on linux (#1770)",
+      "description": "Xbox One instruments driven by the xone kernel driver are exposed as\nevdev joysticks, which Unity reports as native devices with the \"Linux\"\ninterface. HIDrogen's LinuxShim removes these on the assumption that its\nhidraw backend will re-provide them, but xone devices have no hidraw\nnode, so the instrument is recognized and then immediately disconnects\non boot (see #1486, TheNathannator/HIDrogen#15).\n\nAdd Input System layouts for the xone-driven Rock Band 4 instruments\n(Mad Catz drumkit and Stratocaster, PDP Jaguar/Riffmaster) which\ntranslate the xone drivers' evdev state into full instrument controls.\nDevices matching these layouts are renamed to the \"SDL\" interface as\nthey are created so that HIDrogen leaves them alone; devices created\nbefore this can claim them are adopted afterwards, recreated with the\ninstrument layout while keeping their native device ID."
+    },
+    {
+      "sha": "2120b68c4568e36257cff1a7e91c427c0fcdf9c1",
+      "author": "Frickitickitavi",
+      "summary": "Fix MIDI Drumkit quickbind (#1872)",
+      "description": ""
+    },
+    {
+      "sha": "01c3a7202619760a3e0f4e4075e4db70f05042a2",
+      "author": "polson",
+      "summary": "Stop startup hanging when a saved binding has no control selected (#1869)",
+      "description": ""
+    }
+  ]
+}
