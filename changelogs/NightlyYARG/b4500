@@ -1,0 +1,58 @@
+{
+  "commits": [
+    {
+      "sha": "c740504ad97838b89ffc1e6492a6334cb9b3f69c",
+      "author": "polson",
+      "summary": "Fix overshell missing script, help bar drop, warning row color and loading phrase overlap (#1884)",
+      "description": "* Remove the missing CardActivity script from the overshell column prefab\n\n* Keep the help bar and strip footer still when a song starts\n\n* Keep warning row text red when highlighted\n\n* Stop the loading phrase running under the song speed setting"
+    },
+    {
+      "sha": "0311535fc5fc9c4d85800e0564b45b472404e006",
+      "author": "polson",
+      "summary": "Fix doubled help bar when starting a song and late help bar in the library (#1882)",
+      "description": "* Drop the help bar back down once the song-start slide finishes\n\n* Show the help bar in the same frame as the menu that set it\n\n* Drop the overshell doc edit now that the doc is gone from dev\n\n* Stop the music library leaving old help bar buttons on the stack"
+    },
+    {
+      "sha": "13ad81d12af411e41a6feafa4956a77eddeed593",
+      "author": "polson",
+      "summary": "Only open overshell cards with Start, even for players without menu control (#1883)",
+      "description": ""
+    },
+    {
+      "sha": "24f17ce1aeeab8a0dc8257ffaf29c356872f6eb9",
+      "author": "polson",
+      "summary": "Remove accidentally merged overshell docs",
+      "description": ""
+    },
+    {
+      "sha": "63642e1eeb2765f1b556fd6054ce6bf96cbdfdb3",
+      "author": "Pharylon",
+      "summary": "fixed two camera bugs (#1881)",
+      "description": ""
+    },
+    {
+      "sha": "4bc9a35b4b12513bb08f36fbff76e246d3acf680",
+      "author": "polson",
+      "summary": "Stop overshell card headers expanding on player activity (#1878)",
+      "description": ""
+    },
+    {
+      "sha": "e1fc11331fcaaf513c69da22dfd5a02dfc3a1297",
+      "author": "polson",
+      "summary": "Core pointer update for Move PK chord labels from global setting to profile setting",
+      "description": ""
+    },
+    {
+      "sha": "7ec39a5d3c1e52a5b5b4290e045feaefed457555",
+      "author": "Frickitickitavi",
+      "summary": "Move PK chord labels from global setting to profile setting (#1861)",
+      "description": "* Move PK chord labels from global setting to profile setting\n\n* Address PR feedback"
+    },
+    {
+      "sha": "cce485e70eaf098a8f08b62e223c9747ef1394b5",
+      "author": "polson",
+      "summary": "Stop xone instrument layouts from breaking startup (#1877)",
+      "description": ""
+    }
+  ]
+}
