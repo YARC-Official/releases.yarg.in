@@ -1,0 +1,10 @@
+{
+  "commits": [
+    {
+      "sha": "82c87b9a02d0198932dacf1feb6dd23538c25d14",
+      "author": "Supersonicboss1",
+      "summary": "Add localization support to HeaderTabs; rename \"Bindings\" to \"Binding Sets\"",
+      "description": ""
+    }
+  ]
+}
