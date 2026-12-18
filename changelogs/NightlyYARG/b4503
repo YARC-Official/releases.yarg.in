@@ -1,0 +1,22 @@
+{
+  "commits": [
+    {
+      "sha": "31e4db7560c5b1d0e84a777bc6c09fe4d8b3d1d8",
+      "author": "polson",
+      "summary": "Fix the menu sometimes ignoring button presses (#1888)",
+      "description": "* Give menu navigation back when an overshell card collapses\n\n* Clear intercepted presses when menu input is blocked\n\n* Fix bugs\n\n* Improve position change performance\n\n* Make the overshell fix code easier to follow"
+    },
+    {
+      "sha": "adcece51572a958154eea06bd830de9061fa2932",
+      "author": "Dansla116",
+      "summary": "Adjust music library sidebar spacing (#1887)",
+      "description": ""
+    },
+    {
+      "sha": "850e71e0ae70ad1b3d78224e161859e30a93472a",
+      "author": "polson",
+      "summary": "Let the pause menu open at the end of a replay (#1889)",
+      "description": "* Let the pause menu open at the end of a replay\n\n* Flatten TogglePause guards with named booleans"
+    }
+  ]
+}
