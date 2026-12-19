@@ -1,0 +1,22 @@
+{
+  "commits": [
+    {
+      "sha": "888c9ed4f1fd8999c437e57a775aefa94c846cc6",
+      "author": "polson",
+      "summary": "Fix career and profile binding issues (#1892)",
+      "description": "* Fix career launch state, unlock displays, and song subtitles\n\n* Fix profile binding set editing and import bugs\n\n* Keep manual Add New Binding when no dummy controller\n\n* Show artist only in career song subtitles"
+    },
+    {
+      "sha": "b5e0b66e19d8a7aca174a8cb24b45f75ad4138b9",
+      "author": "polson",
+      "summary": "Show the guest profile row in the normal colour",
+      "description": ""
+    },
+    {
+      "sha": "5afd17f4f78fbb5f85aed464015760871259dd74",
+      "author": "polson",
+      "summary": "Add guest profile to the overshell profile picker (#1894)",
+      "description": "* Mark profiles already in use in the overshell profile picker\n\n* Add guest profile to the overshell profile picker and seat tags\n\n* Streamline guest profile and localization code from refactor pass\n\n* Make guest profile code read top to bottom\n\n* Give guests a typed identity and simplify overshell rendering\n\n* Collapse short calls to one line per grandma call rules\n\n* Drop unwired avatar container field, use avatar parent directly\n\n* Never auto-assign a profile on join and hide guests from the profiles list\n\n* Go back from the bots picker when its header is clicked while joining"
+    }
+  ]
+}
