@@ -1,0 +1,16 @@
+{
+  "commits": [
+    {
+      "sha": "51e071ff66a600edf37c46707fbb7556384bd825",
+      "author": "panama1986",
+      "summary": "Add Song LoadingPhrase to \"Loading Venue\" screen (#1896)",
+      "description": ""
+    },
+    {
+      "sha": "8488e9cafbba4cce2987cec523c6409c56752705",
+      "author": "wyrdough",
+      "summary": "Wait for venue/character load before starting song",
+      "description": ""
+    }
+  ]
+}
