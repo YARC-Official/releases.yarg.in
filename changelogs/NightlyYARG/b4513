@@ -1,0 +1,28 @@
+{
+  "commits": [
+    {
+      "sha": "13f242d3892284530011c24f7a824d2a0f183741",
+      "author": "polson",
+      "summary": "Keep profiles held on a controller in other players' profile pickers (#1899)",
+      "description": ""
+    },
+    {
+      "sha": "9cb46790985366072fc46d8f71af552ff9fa5902",
+      "author": "polson",
+      "summary": "Move overshell cards when profiles are reordered (#1897)",
+      "description": "* Move overshell cards when profiles are reordered\n\n* Sync overshell order after profiles screen moves"
+    },
+    {
+      "sha": "b209c32eef398df88942f625db07296f986292df",
+      "author": "polson",
+      "summary": "Make Back from Assign to Slot return to Assign To in character select (#1893)",
+      "description": ""
+    },
+    {
+      "sha": "a931f155023b5c13c8c5a6b11900ec669ee74796",
+      "author": "polson",
+      "summary": "Show the hex code on colour rows and drop the doubled picker outline (#1898)",
+      "description": ""
+    }
+  ]
+}
