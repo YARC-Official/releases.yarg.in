@@ -1,0 +1,34 @@
+{
+  "commits": [
+    {
+      "sha": "8db2902c31f97f3ec09988a1d966d541b1c5384a",
+      "author": "polson",
+      "summary": "Fix unison bonuses making replays fail verification at random (#1891)",
+      "description": "* Catch up engines held at unisons each frame and after replay seeks\n\n* Update YARG.Core with simplified unison gate\n\n* Award unison bonuses in a pass before each frame's player updates and replay seeks\n\n* Update YARG.Core with two-pass UpdateEngines\n\n* Remove method comments and use named arguments in unison bonus code\n\n* Clarify unison participant naming and update YARG.Core"
+    },
+    {
+      "sha": "02abe93d2257b8a1aaafc8f66da1f6fd46181c08",
+      "author": "polson",
+      "summary": "Start songs from difficulty select without readying every bot (#1900)",
+      "description": "* Start songs from difficulty select without readying every bot\n\n* Grey out the help bar green action when the song cannot start\n\n* Show a hold start all button in the difficulty select header\n\n* Move the hold start all button below song speed with a green background\n\n* Label the hold button Ready All and move it to the top left\n\n* Line up the ready button, loading text, and song speed\n\n* Tighten the ready button and center the loading text padding\n\n* Give the ready button text and loading phrase even horizontal padding\n\n* Widen the ready button while keeping its content centered\n\n* Allow readying up bot cards from their Ready row\n\n* Clean up the hold-start-all code for readability\n\n* Keep the help bar from animating the Ready All hold and make Ready All opaque\n\n* Line up difficulty select and bottom bar edges\n\n* Line up help bar and music player icons with the overshell\n\n* Simplify the Ready All code so it is easier to follow\n\n* Make the Ready All button green and move it below the song speed\n\n* Add tests for bots standing by and the Ready All button\n\n* Stop an error being logged when holding Ready All starts the song"
+    },
+    {
+      "sha": "d3238a9659e8a0ea068c688c404375f7ab24453a",
+      "author": "polson",
+      "summary": "Make drum highway Configure buttons open their configuration pages (#1914)",
+      "description": ""
+    },
+    {
+      "sha": "17e82bec3a35ffcd375ae3212a669d960fc471a6",
+      "author": "polson",
+      "summary": "Core pointer update for Strip rich text tags regardless of letter case",
+      "description": ""
+    },
+    {
+      "sha": "8871745d39627799032b29454ef1a87977cf7f9b",
+      "author": "polson",
+      "summary": "Fix music library breaking after playing songs with subscript text in their info (#1913)",
+      "description": "* Stop the music library breaking on songs with subscript or superscript text\n\n* Strip subscript and superscript tags from loading phrases\n\n* Keep sidebar wrapping from splitting kept rich text tags"
+    }
+  ]
+}
