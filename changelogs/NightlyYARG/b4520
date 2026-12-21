@@ -1,0 +1,46 @@
+{
+  "commits": [
+    {
+      "sha": "bba1918ca8c6310df600d835281467c085e8ef10",
+      "author": "polson",
+      "summary": "Update Minis to fix delayed keyboard and mouse input on Mac (#1908)",
+      "description": ""
+    },
+    {
+      "sha": "12fd963a62dae181c5ce5adf8785fe5bbe7bbad6",
+      "author": "polson",
+      "summary": "Stop ignored controllers from joining and driving menus (#1909)",
+      "description": ""
+    },
+    {
+      "sha": "5cf9dfda00cd206a6ece85d5ac637255ceb7baa6",
+      "author": "polson",
+      "summary": "Fix lost highway preset images and buffer sizes (#1904)",
+      "description": "* Keep highway preset images and the saved ASIO buffer size from being lost\n\n* Keep the playback buffer length when no audio device can be opened at startup"
+    },
+    {
+      "sha": "688923ed681f3ccf6802b0eb3ef2e55289d5d315",
+      "author": "polson",
+      "summary": "Stop settings text from overlapping or getting cut off (#1906)",
+      "description": ""
+    },
+    {
+      "sha": "3dc68f2774d4469c5927c4e949140dd095240dc2",
+      "author": "Pharylon",
+      "summary": "Fixed issue with Overshell navigation using MIDI drumkit (#1901)",
+      "description": ""
+    },
+    {
+      "sha": "08d65d9b365f574089949acd088bf48cff4fb126",
+      "author": "polson",
+      "summary": "Fix overshell error logged when the menu scene loads (#1905)",
+      "description": ""
+    },
+    {
+      "sha": "fa1e597782a717a5aad9e3e418884b1db172c68a",
+      "author": "polson",
+      "summary": "Fix overshell vocal picker and join bugs (#1903)",
+      "description": "* Keep profiles held on a controller in other players' profile pickers\n\n* Fix overshell auto-start, stale ready, join cap and row sizing bugs\n\n* Restore always-on vocals default for controller-less click joins\n\n* Remove missing-microphone warning from the vocalist card"
+    }
+  ]
+}
