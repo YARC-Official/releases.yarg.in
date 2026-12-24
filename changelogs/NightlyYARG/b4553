@@ -1,0 +1,172 @@
+{
+  "commits": [
+    {
+      "sha": "5f6a7475456b88027b8b8924d40b99afee9af36d",
+      "author": "polson",
+      "summary": "Show the next setlist song on the score screen (#1942)",
+      "description": ""
+    },
+    {
+      "sha": "4e7530b1a3d365681cde64f5c1f07e399e890a5a",
+      "author": "polson",
+      "summary": "Core pointer update for Fix frame-rate and player-order dependent Star Power scoring",
+      "description": ""
+    },
+    {
+      "sha": "2547acc543a2ad407962ea83d5e5afe7e4f3ea92",
+      "author": "polson",
+      "summary": "Unlock career tiers that have no requirement and show unlocked tiers below locked ones (#1941)",
+      "description": ""
+    },
+    {
+      "sha": "12f2518f9f0e244ff46cea9e79fcb7dead1d74a6",
+      "author": "polson",
+      "summary": "Show the last nightly build for the previous replay version (#1939)",
+      "description": ""
+    },
+    {
+      "sha": "779a7338493ae26a7d982207815a73c2dcc648e5",
+      "author": "polson",
+      "summary": "Let players change difficulty between setlist songs (#1940)",
+      "description": "* Let players hold green on the score screen to change difficulty before the next setlist song\n\n* Change the score screen hold text to Select Difficulty\n\n* Let players change profile from the overshell settings"
+    },
+    {
+      "sha": "d508f613c6f46cc1e1eb0fd669afc04f0a3c3730",
+      "author": "polson",
+      "summary": "Core pointer update for Fix 12 bugs in scoring, charts, song cache and audio",
+      "description": ""
+    },
+    {
+      "sha": "a2805269cd8affcba5c3bede0b7f4efd589d343f",
+      "author": "polson",
+      "summary": "Open the profile picker on the likeliest profile and offer microphones when connecting (#1938)",
+      "description": ""
+    },
+    {
+      "sha": "924f57dbcae75783c544c3c5db1bf4cc7317cf8c",
+      "author": "polson",
+      "summary": "Fix 17 bugs in gameplay, practice, menus and venues (#1936)",
+      "description": "* Fix 17 bugs in gameplay, practice, menus and venues\n\n* Only count full practice runs toward the best accuracy\n\n* Make venue seeking and practice note counting easier to follow"
+    },
+    {
+      "sha": "967b983e3d474902fdbea2edea705f3e8e8aef40",
+      "author": "polson",
+      "summary": "Fix player cards not following controllers, microphones and setlists (#1934)",
+      "description": "* Fix overshell cards not following controllers, microphones and setlists\n\n* Add tests for the overshell controller, microphone and setlist fixes"
+    },
+    {
+      "sha": "d645c695fa62ef413b3e99fa798b31ac2062bcbd",
+      "author": "polson",
+      "summary": "Fix profiles losing instruments, controllers and MIDI bindings (#1933)",
+      "description": "* Fix profiles losing instruments, controllers and MIDI bindings\n\n* Add tests for keeping profile instruments, controllers and colors\n\n* Fix exported binding sets not importing again"
+    },
+    {
+      "sha": "cf4544a9119507c2b6cad6206933bf418f2bd627",
+      "author": "polson",
+      "summary": "Keep settings and controls when updating from 0.15 (#1935)",
+      "description": "* Keep settings and controls when updating from 0.15\n\n* Let untouched keyboard vocals controls move to the new defaults\n\n* Make the old default controls check easier to follow"
+    },
+    {
+      "sha": "886e88aa40f0dbf56d323056b5839bd63d49ac26",
+      "author": "polson",
+      "summary": "Core pointer update for Fix RBN song updates not loading on Linux",
+      "description": ""
+    },
+    {
+      "sha": "4cb34ccafafdadbc67c94c00609af70876740115",
+      "author": "polson",
+      "summary": "Make every dialog usable with only strum and frets or drum pads (#1932)",
+      "description": ""
+    },
+    {
+      "sha": "65ebcdc2f051571a1c14134344a583f9e67951c3",
+      "author": "polson",
+      "summary": "Fix music library search, filters, playlists and Play a Show (#1926)",
+      "description": "* Fix music library search, filters, playlists and Play a Show\n\n* Make the show picker and favorites loading easier to follow\n\n* Make search tests independent of loaded songs"
+    },
+    {
+      "sha": "8086608ed03e52f0641d9cdb6b39b9893b491fd9",
+      "author": "polson",
+      "summary": "Apply Reduce Flashing Lights to venues with their own animations (#1931)",
+      "description": ""
+    },
+    {
+      "sha": "c4ed57650ef90970b69b0e58081a5a1deb630688",
+      "author": "polson",
+      "summary": "Show a flashing lights warning on first launch (#1930)",
+      "description": ""
+    },
+    {
+      "sha": "2281ce26f7497aad90d0ec892d4a8803a431c49b",
+      "author": "polson",
+      "summary": "Let the band start a song when a player can't play it (#1929)",
+      "description": "* Sit players out automatically when they can't play the song\n\n* Make the overshell sitting-out checks easier to read\n\n* Show why a player is sitting out in the same row"
+    },
+    {
+      "sha": "06a0a8ace7b5dae347077518d835fa1074b270e5",
+      "author": "jstnlef",
+      "summary": "Keep the settings highway preview bound to its render texture (#1928)",
+      "description": "LateUpdate can run before FakeTrackPlayer.Start disables texture recreation. The gameplay renderer then replaces the preview camera's target, leaving the settings image blank. Only allocate a gameplay texture when the gameplay output is assigned.\n\nCover the first-frame timing in EditMode and verify repeated settings opens before and after exiting a song."
+    },
+    {
+      "sha": "6653d22af7073b307d42e4f77518b68f71af2d24",
+      "author": "polson",
+      "summary": "Keep controllers in the same overshell position when players swap (#1920)",
+      "description": ""
+    },
+    {
+      "sha": "48e918ee125827366121305091cbb6c0f8f33c43",
+      "author": "polson",
+      "summary": "Fix Practice Mode restarts, section selection and vocals stats (#1924)",
+      "description": ""
+    },
+    {
+      "sha": "b1e2c2b0858c1d20d65fe3ba8c0fd214a383d345",
+      "author": "polson",
+      "summary": "Fix audio and visuals drifting apart with calibration, song speed, and song offsets (#1919)",
+      "description": "* Fix audio and visuals drifting apart with calibration, song speed, and song offsets\n\n* Make the hit window, auto-calibration, and song start timing easier to read"
+    },
+    {
+      "sha": "abc8310d26dc9ae771623d89fc34e21967c5679e",
+      "author": "polson",
+      "summary": "Fix career progress, unlock popups and unlock videos (#1921)",
+      "description": ""
+    },
+    {
+      "sha": "785d5c221a7cf3c40b1a99832d4ff4302c79f463",
+      "author": "polson",
+      "summary": "Fix creating, deleting, copying and quick binding in the Binding Sets editor (#1923)",
+      "description": ""
+    },
+    {
+      "sha": "38aa4bbee62973c7cb1759bc8519ed980dca34b9",
+      "author": "Supersonicboss1",
+      "summary": "Core they pointer (disabled HOPO chord anchoring on 6F)",
+      "description": ""
+    },
+    {
+      "sha": "b11a80a99cdede16bacc8eb30480386617d9e694",
+      "author": "polson",
+      "summary": "Stop players with menu control off from quitting or restarting songs (#1918)",
+      "description": "* Stop players with menu control off from using the in-song menus\n\n* Simplify the checks for players without menu control"
+    },
+    {
+      "sha": "56f8920fb9f23e5bf83561b4a723bda0fb3eb689",
+      "author": "polson",
+      "summary": "Stop players with menu control off from skipping the score screen (#1917)",
+      "description": "* Limit score screen controls for players with menu control off\n\n* Mark each menu button that players without menu control can use"
+    },
+    {
+      "sha": "9f9bb806f1986cebcbae1115e59e79f1ed639d31",
+      "author": "polson",
+      "summary": "Keep controllers with the right player in the overshell (#1916)",
+      "description": "* Keep controllers with the right player in the overshell\n\n* Simplify how the overshell moves controllers between cards"
+    },
+    {
+      "sha": "de521a85bf85e6525d8ffc1df04428f8ac921865",
+      "author": "polson",
+      "summary": "Core pointer update for replay fixes and frame-rate independent Star Power",
+      "description": ""
+    }
+  ]
+}
