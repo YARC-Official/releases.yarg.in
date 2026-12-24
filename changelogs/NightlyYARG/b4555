@@ -1,0 +1,28 @@
+{
+  "commits": [
+    {
+      "sha": "838a4e74d326f7767dc3445d5fdbe8397f00351e",
+      "author": "polson",
+      "summary": "Show startup warnings after loading and clear the red player icon when a controller joins (#1950)",
+      "description": ""
+    },
+    {
+      "sha": "8092c4b0c73a79169eeaffb48dededfb633de858",
+      "author": "polson",
+      "summary": "Move Change Profile above Position and confirm before ignoring a device (#1948)",
+      "description": ""
+    },
+    {
+      "sha": "482f8c60ac2b8f00093ae99898859890abade240",
+      "author": "polson",
+      "summary": "Core pointer update for Fix Pro Keys rewinds, guitar range compression, kick removal, venue events and preset copies",
+      "description": ""
+    },
+    {
+      "sha": "2b10032e5bc2b1f92792c33d66418c070b7675d1",
+      "author": "polson",
+      "summary": "Fix venue seeking, stuck buttons, Edit HUD, the fail meter and Pro Keys ranges (#1946)",
+      "description": ""
+    }
+  ]
+}
