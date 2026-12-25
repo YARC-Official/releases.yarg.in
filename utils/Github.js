@@ -41,47 +41,52 @@ export async function GetSortedReleases(repositoryAuthor, repositoryName, quanti
     return data;
 }
 
-/**
- *
- * @param {string} repositoryAuthor
- * @param {string} repositoryName
- * @param {string} branch
- * @param {string} since
- * @param {string} [until]
- * @returns
- */
-export async function GetCommits(repositoryAuthor, repositoryName, branch, since, until) {
+export async function GetBranchCommitCounts(repositoryAuthor, repositoryName, branch) {
     const data = await GithubGraphQL(`
-        query GetCommits($owner: String!, $repo: String!, $branch: String!, $since: GitTimestamp!, $until: GitTimestamp) {
+        query($owner: String!, $repo: String!, $branch: String!) {
             repository(owner: $owner, name: $repo) {
-                ref(qualifiedName:$branch) {
-                target {
-                ... on Commit {
-                    history(first: 100, since:$since, until:$until) {
-                    nodes {
-                        oid,
-                        author {
-                            name,
-                            user {
-                                login
+                ref(qualifiedName: $branch) {
+                    target {
+                        ... on Commit {
+                            history(first: 100) {
+                                nodes {
+                                    oid
+                                    parents(first: 1) { nodes { oid } }
+                                    history { totalCount }
+                                }
                             }
-                        },
-                        messageHeadline
-                        message
-                    }
+                        }
                     }
                 }
-                }
-            }
             }
         }
     `, {
         owner: repositoryAuthor,
         repo: repositoryName,
-        branch,
-        since,
-        until
+        branch
     });
 
-    return data.repository.ref.target.history.nodes;
+    const nodes = data.repository.ref.target.history.nodes;
+    const nodesByOid = new Map(nodes.map(node => [node.oid, node]));
+    const commits = [];
+
+    for (let node = nodes[0]; node; node = nodesByOid.get(node.parents.nodes[0]?.oid)) {
+        commits.push({ oid: node.oid, commitCount: node.history.totalCount });
+    }
+
+    return commits;
+}
+
+export async function GetCommitsBetween(repositoryAuthor, repositoryName, baseSha, headSha) {
+    const response = await fetch(
+        `https://api.github.com/repos/${repositoryAuthor}/${repositoryName}/compare/${baseSha}...${headSha}`,
+        { headers: { authorization: `token ${process.env.GITHUB_TOKEN}` } }
+    );
+
+    if (!response.ok) {
+        throw new Error(`Failed to compare ${baseSha}...${headSha}: HTTP ${response.status}`);
+    }
+
+    const { commits } = await response.json();
+    return commits.reverse();
 }

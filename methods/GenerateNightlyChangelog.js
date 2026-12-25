@@ -2,7 +2,7 @@ import fs from "fs/promises";
 import path from "path";
 
 import { NIGHTLYYARG_CHANGELOG_FOLDER } from "../utils/const.js";
-import { GetCommits, GetSortedReleases } from "../utils/Github.js";
+import { GetBranchCommitCounts, GetCommitsBetween, GetSortedReleases } from "../utils/Github.js";
 
 const data = await GetSortedReleases("YARC-Official", "YARG-BleedingEdge", 2);
 const releases = data.repository.releases.nodes;
@@ -12,19 +12,36 @@ if(releases.length < 2) {
     process.exit(1);
 }
 
-const currentTag = releases[0]?.tagName;
-const currentTimestamp = releases[0]?.publishedAt;
-const previousTimestamp = releases[1]?.publishedAt;
+const currentTag = releases[0].tagName;
+const previousTag = releases[1].tagName;
 
-const commits = await GetCommits("YARC-Official", "YARG", "dev", previousTimestamp, currentTimestamp);
-const formattedCommits = commits.map(commit => {
+const branchCommits = await GetBranchCommitCounts("YARC-Official", "YARG", "dev");
+
+function FindBuiltCommit(tag) {
+    const commit = branchCommits.find(({ commitCount }) => `b${commitCount}` === tag);
+
+    if (!commit) {
+        console.log(`::error::Could not find the commit ${tag} was built from`);
+        process.exit(1);
+    }
+
+    return commit.oid;
+}
+
+const commits = await GetCommitsBetween(
+    "YARC-Official",
+    "YARG",
+    FindBuiltCommit(previousTag),
+    FindBuiltCommit(currentTag)
+);
+const formattedCommits = commits.map(({ sha, author, commit }) => {
     const separator = "\n";
     const summary = commit.message.split(separator)[0].trim();
     const description = commit.message.substring(summary.length).trim();
 
     return {
-        sha: commit.oid,
-        author: commit.author?.user?.login ?? commit.author?.name ?? null,
+        sha,
+        author: author?.login ?? commit.author?.name ?? null,
         summary,
         description,
     }
