@@ -51,7 +51,7 @@ function FormatCommit({ sha, author, commit }) {
 
     return {
         sha,
-        author: author?.login ?? commit.author?.name ?? null,
+        author: author?.login ?? "unknown author",
         summary,
         description,
     }
