@@ -1,0 +1,16 @@
+{
+  "commits": [
+    {
+      "sha": "838a4e74d326f7767dc3445d5fdbe8397f00351e",
+      "author": "polson",
+      "summary": "Show startup warnings after loading and clear the red player icon when a controller joins (#1950)",
+      "description": ""
+    },
+    {
+      "sha": "8092c4b0c73a79169eeaffb48dededfb633de858",
+      "author": "polson",
+      "summary": "Move Change Profile above Position and confirm before ignoring a device (#1948)",
+      "description": ""
+    }
+  ]
+}
