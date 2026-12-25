@@ -90,3 +90,41 @@ export async function GetCommitsBetween(repositoryAuthor, repositoryName, baseSh
     const { commits } = await response.json();
     return commits.reverse();
 }
+
+export async function GetSubmoduleChanges(repositoryAuthor, repositoryName, submodulePath, shas) {
+    if (shas.length === 0) {
+        return new Map();
+    }
+
+    const data = await GithubGraphQL(`
+        query($owner: String!, $repo: String!, $path: String!) {
+            repository(owner: $owner, name: $repo) {
+                ${shas.map(sha => `
+                    commit_${sha}: object(oid: "${sha}") {
+                        ... on Commit {
+                            oid
+                            changedFilesIfAvailable
+                            file(path: $path) { oid }
+                            parents(first: 1) { nodes { file(path: $path) { oid } } }
+                        }
+                    }
+                `).join("")}
+            }
+        }
+    `, {
+        owner: repositoryAuthor,
+        repo: repositoryName,
+        path: submodulePath
+    });
+
+    const changes = Object.values(data.repository).map(commit => ({
+        sha: commit.oid,
+        previousSha: commit.parents.nodes[0].file.oid,
+        currentSha: commit.file.oid,
+        isOnlyChange: commit.changedFilesIfAvailable === 1
+    }));
+
+    return new Map(changes
+        .filter(({ previousSha, currentSha }) => previousSha !== currentSha)
+        .map(change => [change.sha, change]));
+}
