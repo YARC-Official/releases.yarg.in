@@ -1,0 +1,10 @@
+{
+  "commits": [
+    {
+      "sha": "64508923934d9b64c23595437408dcd9464e304c",
+      "author": "polson",
+      "summary": "Award unison bonuses as soon as the last player finishes (YARG.Core #538)",
+      "description": ""
+    }
+  ]
+}
