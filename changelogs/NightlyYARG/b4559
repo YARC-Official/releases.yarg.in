@@ -1,0 +1,10 @@
+{
+  "commits": [
+    {
+      "sha": "5d6b4078ba7afe3b48c99263567ed29e591e9d6e",
+      "author": "polson",
+      "summary": "Keep your place in the music library after playing a song in score-based sorts (#1951)",
+      "description": ""
+    }
+  ]
+}
