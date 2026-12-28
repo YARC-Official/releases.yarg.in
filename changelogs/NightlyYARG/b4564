@@ -1,0 +1,34 @@
+{
+  "commits": [
+    {
+      "sha": "a8f612f7c0c80ad377535dc49d89a8b834d43d88",
+      "author": "polson",
+      "summary": "Fix Edit HUD and pause menu settings bugs (#1957)",
+      "description": "* Fix Edit HUD and pause menu settings bugs\n\n* Hide No Fail in the pause menu in practice and when watching a replay"
+    },
+    {
+      "sha": "d29408e485a646a3d0d42789ff7763ca25503a5f",
+      "author": "Supersonicboss1",
+      "summary": "Add 6F Rhythm, Coop, and Keys to unison grouping list",
+      "description": ""
+    },
+    {
+      "sha": "6b92d837582bca7647c2c1b08eebbd33358c0165",
+      "author": "polson",
+      "summary": "Fix the highway disappearing after dragging it straight up or down in Edit HUD (#1956)",
+      "description": ""
+    },
+    {
+      "sha": "4b6b10c03add9f59ee234130b1b6edbf44550bf7",
+      "author": "polson",
+      "summary": "Fix stuck controls and an error in Filters, Free Harmony order and overlapping music skips (#1954)",
+      "description": ""
+    },
+    {
+      "sha": "140ff478168fc1af2db8f1f338be24128a466ea9",
+      "author": "polson",
+      "summary": "Use the normal background when the Editor's test venue can't be loaded (#1953)",
+      "description": ""
+    }
+  ]
+}
