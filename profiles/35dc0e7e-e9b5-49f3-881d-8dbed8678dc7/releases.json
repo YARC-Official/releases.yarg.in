@@ -1,5 +1,11 @@
 [
     {
+        "uuid": "156a0918-a1dc-4271-b28b-5953876348e8",
+        "url": "https://releases.yarg.in/profiles/35dc0e7e-e9b5-49f3-881d-8dbed8678dc7/releases/156a0918-a1dc-4271-b28b-5953876348e8.json",
+        "tag": "b4566",
+        "release": "2026-12-29T20:52:00Z"
+    },
+    {
         "uuid": "93b28016-5b26-4588-bc8d-701e564e40ef",
         "url": "https://releases.yarg.in/profiles/35dc0e7e-e9b5-49f3-881d-8dbed8678dc7/releases/93b28016-5b26-4588-bc8d-701e564e40ef.json",
         "tag": "b4564",
