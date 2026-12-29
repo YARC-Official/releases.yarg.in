@@ -1,0 +1,16 @@
+{
+  "commits": [
+    {
+      "sha": "82fe811412e4b47c1617a5ab16217a4cf058d892",
+      "author": "polson",
+      "summary": "Ignore only the chosen controller when two are identical (#1960)",
+      "description": ""
+    },
+    {
+      "sha": "1c760c63a1e5bb7c34b4e0a94fe84b999b739fa6",
+      "author": "polson",
+      "summary": "Return a reconnected controller to the player who lost it (#1959)",
+      "description": ""
+    }
+  ]
+}
