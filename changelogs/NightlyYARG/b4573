@@ -1,0 +1,46 @@
+{
+  "commits": [
+    {
+      "sha": "914c5cc4527e472c8b6c16777bf68ccd7dc158fa",
+      "author": "github-actions[bot]",
+      "summary": "New Crowdin translations by GitHub Action (#1543)",
+      "description": "Co-authored-by: Crowdin Bot <support+bot@crowdin.com>\nCo-authored-by: wyrdough <nathan@nwacg.net>"
+    },
+    {
+      "sha": "54d0ed7a8efdd2fb0ad152a96d2e239df27079f3",
+      "author": "taynaron",
+      "summary": "Bump VLC to newer nightlies (#1845)",
+      "description": "* Run video on current libVLC 4 nightlies\n\nLibVLCSharp.dll is now 71e10c0 (from vlc-path-setting), past libVLC's\nparser API split (libvlc_parser_queue -> task_new_parse/submit). The old\nDLL threw EntryPointNotFoundException inside OpenAsync with any nightly\nfrom 2026-09-23 on, so the video silently never appeared. Against the\n2026-12-07 nightly (277d9be7) only libvlc_downloader_queue (unused) and\nan enum name are missing. vlc-unity plugins stay at 5f3bb75e.\n\nYargVideoPlayer now awaits OpenAsync, logs a failure, and falls back to\nUnity's VideoPlayer instead of dropping the exception.\n\nvlc/build.sh pins LibVLCSharp and vlc-unity to exact commits.\nvlc/run-linux-nightly.sh launches a Linux build against an extracted\nnightly snap; BUILDING.md documents why each step is needed (VLC 3's\nlibvlccore.so.9 collision, the snap's graphics stack, libidn and the\nlibbz2.so.1.0 alias).\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* Modified vlc build script to extract what it needs from a snap file on linux\n\n* ensure nvidia avcodec patch is applied in linux vlc\n\n* Fix the Linux plugin's RUNPATH\n\n* Rebuild VLC assets against the 277d9be7 SDKs\n\nbuild.sh kept an already-extracted SDK whatever its commit, so moving\nVLC_SDK_COMMIT still built the Mac and Windows plugins against the\nprevious nightly while BUILT_WITH recorded the new one. Each extracted\nSDK now records its commit and is re-extracted when it changes.\n\nThe win64 SDK is now read from the nightly's .7z with 7-Zip or bsdtar;\nthe .zip fallback never worked, as that archive has no sdk/.\n\nEnable the Mac plugin for the macOS Editor so it loads in Play mode.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* Make the macOS SDK fetch skip its download when current\n\n* Delete vlc/run-linux-nightly.sh\n\n* Fall back when libVLC opens a video but never shows a picture.\n\nReplace the deleted Linux run script with manual steps in BUILDING.md; document the macOS Editor libVLC setup.\n\n---------\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>"
+    },
+    {
+      "sha": "20ad0ecc99bed41292d4ecfa7e0979aa343984d2",
+      "author": "taynaron",
+      "summary": "Park the background video at pause on Unity's player too (#1829)",
+      "description": "Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com>"
+    },
+    {
+      "sha": "c296fc0caab6217c9f5f4096082b494bcc7153ee",
+      "author": "wyrdough",
+      "summary": "Update builtin careers",
+      "description": ""
+    },
+    {
+      "sha": "719d367b5b13b4bf93759539ed2788bcdbdafa00",
+      "author": "wyrdough",
+      "summary": "Update song credit sources",
+      "description": ""
+    },
+    {
+      "sha": "38fe0b28f70a1a59a270117b61877531a603b5bf",
+      "author": "Supersonicboss1",
+      "summary": "Fix single-participant unisons breaking the display",
+      "description": ""
+    },
+    {
+      "sha": "2f6646ed932ac48c5cced0558d9b6e3ae5644042",
+      "author": "Supersonicboss1",
+      "summary": "Improve closeup cam placement and DOF",
+      "description": ""
+    }
+  ]
+}
