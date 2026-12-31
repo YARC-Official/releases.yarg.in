@@ -1,0 +1,34 @@
+{
+  "commits": [
+    {
+      "sha": "4c8b609c3e78fbbeee5a4a67404a6f04538c7ccc",
+      "author": "taynaron",
+      "summary": "VLC vulkan flip (#1846)",
+      "description": "* Flip Linux Vulkan VLC output in our blit to keep vlc-unity's direct output\n\nvlc-unity writes straight into OutputTexture under Vulkan only when\nneither flipTextureX nor flipTextureY is set; otherwise it copies every\nframe into a Texture2D and blits it into a second texture. On Linux\nVulkan, leave the player unflipped and do the 180-degree flip in\nBlitContained instead.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* Route the VLC init fallback through FallBackToUnity; drop redundant LibVLC check\n\nFallBackToUnity(reason) logs and switches to Unity's player in one\nplace; Prepare() alone configures that player. The VLCMediaPlayer.LibVLC\n== null check is dropped: MediaPlayer is built from that LibVLC, so the\nMediaPlayer == null check before it already covers it. An init failure\nnow destroys the VLCMediaPlayer it had enabled rather than leaving it\nupdating.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* Simplify YargVideoPlayer's isLooping; drop the unused time setter\n\nisLooping keeps its own field and always sets Unity's player too, which\nis idle under VLC, so the per-backend branches go. Every seek goes\nthrough Seek(), so time is read-only.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* De-duplicate background video re-parks and the VLC song-video check\n\nResyncVideoToSong and ReparkForSpeed share TryReparkAhead; the\nsong-folder-on-VLC test the controller repeated is FollowsOnVlc; and\nGetVideoPlaybackTime() delegates to its overload.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>"
+    },
+    {
+      "sha": "b8bd9959f2fce2c8f9624d5c88fc45644f75fc42",
+      "author": "Supersonicboss1",
+      "summary": "Fix closeup lookat target being broken on characters with weird bones",
+      "description": ""
+    },
+    {
+      "sha": "8a27006a4078fa3945136ac31dee00e1e4f37129",
+      "author": "wyrdough",
+      "summary": "Don't use song-specific video for MC or SC rated sng format songs when censoring is enabled",
+      "description": "- This is probably half-ass and mildly wrong, brain fried, but seems to work"
+    },
+    {
+      "sha": "3c30903a70c521efef5992933ca74c9a303760c3",
+      "author": "theli-ua",
+      "summary": "Avoid rebuilding OSX shader bundle for custom content if possible (#1874)",
+      "description": "* Avoid rebuilding OSX shader bundle for custom content if possible\n\nCaches built metal shader bundles so that we don't have to rebuild those\nunless actual material/shader changes happened.\n\nAlso add an option of debug export that only exports current platform bundle so that\nit only takes couple seconds.\nThis is meant to be used by content creators for quicker iteration/testing\n\n* Remove spurious shader commit"
+    },
+    {
+      "sha": "e52f103f89452b90a634d682d783f09e2da13fdd",
+      "author": "XaiaX",
+      "summary": "Censor merged static harmony lyrics (YARG.Core #527)",
+      "description": "* Censor merged static harmony lyrics\n\n* Preserve censored lyric durations and word boundaries\n\nInclude the first syllable's duration when censoring a word and\nonly combine syllables when joined or hyphenated.\n\nThis also allows static and merged static lyrics to be censored\nin separate loops without corrupting shared phrases.\n\nAdd regression tests for both cases."
+    }
+  ]
+}
