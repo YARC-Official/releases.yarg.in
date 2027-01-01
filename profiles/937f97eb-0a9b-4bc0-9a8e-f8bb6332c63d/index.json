@@ -1,0 +1,155 @@
+{
+  "type": "setlist",
+  "uuid": "937f97eb-0a9b-4bc0-9a8e-f8bb6332c63d",
+  "metadata": {
+    "name": "YARG Setlist 2",
+    "description": "The second official setlist of YARG is in development, and is brought to you by YARG\u0027s amazing and talented charting team. With an eventual goal of around 100 songs, the setlist aims to highlight underground bands and artists from a wide range of scenes and genres.",
+    "iconUrl": "@/icons/Setlist2.png",
+    "bannerBackUrl": "@/banners/SetlistFront.png",
+    "initialRelease": "2027-01-01T18:55:56.2565156Z",
+    "newsCategory": "setlist_official",
+    "links": {
+      "youtube": {
+        "name": "Setlist Trailers",
+        "url": "https://www.youtube.com/@YARGGame/videos"
+      }
+    },
+    "songs": [
+      {
+        "title": "Half Measures",
+        "artist": "Aaron Musslewhite",
+        "length": 263283,
+        "releaseDate": "2027-01-01T00:00:00.000Z"
+      },
+      {
+        "title": "Stowaway Ants",
+        "artist": "Alpha Bo\u00F6tis",
+        "length": 249882,
+        "releaseDate": "2027-01-01T00:00:00.000Z"
+      },
+      {
+        "title": "Dreamweaver",
+        "artist": "Glass Guillotine",
+        "length": 217846,
+        "releaseDate": "2027-01-01T00:00:00.000Z"
+      },
+      {
+        "title": "In My Head",
+        "artist": "Halfway to Michigan",
+        "length": 149230,
+        "releaseDate": "2027-01-01T00:00:00.000Z"
+      },
+      {
+        "title": "Voidwalker",
+        "artist": "Inflicted",
+        "length": 265241,
+        "releaseDate": "2027-01-01T00:00:00.000Z"
+      },
+      {
+        "title": "No Remedy",
+        "artist": "Levia",
+        "length": 285000,
+        "releaseDate": "2027-01-01T00:00:00.000Z"
+      },
+      {
+        "title": "Bathe in Blood",
+        "artist": "Parasiticide",
+        "length": 186764,
+        "releaseDate": "2027-01-01T00:00:00.000Z"
+      },
+      {
+        "title": "Spirit",
+        "artist": "Practically People",
+        "length": 137094,
+        "releaseDate": "2027-01-01T00:00:00.000Z"
+      },
+      {
+        "title": "Vehemence",
+        "artist": "Reo",
+        "length": 85200,
+        "releaseDate": "2027-01-01T00:00:00.000Z"
+      },
+      {
+        "title": "Allure",
+        "artist": "Shibito",
+        "length": 233655,
+        "releaseDate": "2027-01-01T00:00:00.000Z"
+      },
+      {
+        "title": "Marlboro Mountain",
+        "artist": "Sweet Bike",
+        "length": 191294,
+        "releaseDate": "2027-01-01T00:00:00.000Z"
+      },
+      {
+        "title": "Smile for Me",
+        "artist": "The Robot\u0027s Guide to Living",
+        "length": 204000,
+        "releaseDate": "2027-01-01T00:00:00.000Z"
+      }
+    ],
+    "credits": [
+      {
+        "name": "Dai",
+        "url": "https://youtube.com/@daijyoubs1319"
+      },
+      {
+        "name": "frickitickitavi",
+        "url": "https://www.youtube.com/@fricksfrickincharts"
+      },
+      {
+        "name": "grishhung",
+        "url": "https://youtube.com/@grishhung2828"
+      },
+      {
+        "name": "Hubbubble",
+        "url": "https://youtube.com/@hubbubble6856"
+      },
+      {
+        "name": "ItzSynth",
+        "url": "https://youtube.com/@SynthesizeTime"
+      },
+      {
+        "name": "Miscellany",
+        "url": ""
+      },
+      {
+        "name": "Rulas",
+        "url": "https://youtube.com/@Rulas025"
+      },
+      {
+        "name": "Spachi",
+        "url": "https://www.youtube.com/channel/UCQpGzrCzoaiQ4wlV9pTzs5g"
+      },
+      {
+        "name": "WalterRalts",
+        "url": "https://youtube.com/@WalterRalts"
+      }
+    ],
+    "localeOverrides": {},
+    "badge": "Official"
+  },
+  "version": {
+    "type": "embedded",
+    "version": {
+      "uuid": "30dc108d-4db4-4275-9925-480ac60ac626",
+      "tag": "official2-2027-01-01-0",
+      "release": "2027-01-01T18:55:56.2565156Z",
+      "content": [
+        {
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ],
+          "files": [
+            {
+              "url": "https://github.com/YARC-Official/Official-Setlist-Public/releases/download/official2-2027-01-01-0/official2-0.7z",
+              "fileType": "encrypted"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
