@@ -3,7 +3,7 @@
   "uuid": "8474d8ad-15bd-492c-927b-003940100fa1",
   "metadata": {
     "name": "YARG Official Setlist",
-    "description": "YARG\u0027s Official Setlist is a multi-genre, full-band full-difficulty, in development setlist brought to you by YARG\u0027s amazing and talented charting team. Its eventual goal is to have 80 to 100 songs, all made with love and lots of care. The setlist contains songs from underappreciated artists, along with more well known songs.",
+    "description": "YARG's first official setlist is a celebration of underground bands, independent artists and internet sensations, brought to you by YARG's amazing and talented charting team. With 110 songs, each charted for the full band on all difficulty levels, the setlist covers a wide range of music scenes and genres. Play through the setlist and discover your next favorite up-and-coming act!",
     "badge": "Official",
     "iconUrl": "@/icons/Setlist.png",
     "bannerBackUrl": "@/banners/SetlistBack.png",
@@ -17,18 +17,6 @@
       }
     },
     "songs": [
-      {
-        "title": "Half Measures",
-        "artist": "Aaron Musslewhite",
-        "length": 263283,
-        "releaseDate": "2024-10-26T23:44:20.269Z"
-      },
-      {
-        "title": "Stowaway Ants",
-        "artist": "Alpha Bo\u00F6tis",
-        "length": 249882,
-        "releaseDate": "2024-10-26T23:44:20.269Z"
-      },
       {
         "title": "Blue (feat. Miori Celesta)",
         "artist": "InVerSe",
@@ -84,10 +72,58 @@
         "releaseDate": "2025-02-01T00:00:00.000Z"
       },
       {
-        "title": "Smile for Me",
-        "artist": "The Robot\u0027s Guide to Living",
-        "length": 204000,
-        "releaseDate": "2025-02-01T00:00:00.000Z"
+        "title": "The Deep Blue Silent",
+        "artist": "Allt",
+        "length": 200000,
+        "releaseDate": "2027-01-01T00:00:00.000Z"
+      },
+      {
+        "title": "Get It Right (feat. Kurt Travis)",
+        "artist": "Amarionette",
+        "length": 168685,
+        "releaseDate": "2027-01-01T00:00:00.000Z"
+      },
+      {
+        "title": "Coma",
+        "artist": "Aviations",
+        "length": 648318,
+        "releaseDate": "2027-01-01T00:00:00.000Z"
+      },
+      {
+        "title": "Baby, I Invented the Disco",
+        "artist": "Fox Vibes",
+        "length": 193044,
+        "releaseDate": "2027-01-01T00:00:00.000Z"
+      },
+      {
+        "title": "Therianthropy",
+        "artist": "Hi I\u0027m Case",
+        "length": 281798,
+        "releaseDate": "2027-01-01T00:00:00.000Z"
+      },
+      {
+        "title": "Psycho",
+        "artist": "Rxseboy",
+        "length": 164888,
+        "releaseDate": "2027-01-01T00:00:00.000Z"
+      },
+      {
+        "title": "Flat Circle",
+        "artist": "Sydney Sprague",
+        "length": 185635,
+        "releaseDate": "2027-01-01T00:00:00.000Z"
+      },
+      {
+        "title": "Nerve",
+        "artist": "The Story So Far",
+        "length": 193625,
+        "releaseDate": "2027-01-01T00:00:00.000Z"
+      },
+      {
+        "title": "Schwagger",
+        "artist": "Vukovi",
+        "length": 213140,
+        "releaseDate": "2027-01-01T00:00:00.000Z"
       },
       {
         "title": "God Only Knows (feat. Kasane Teto)",
@@ -138,12 +174,6 @@
         "releaseDate": "2023-07-10T00:00:00.000Z"
       },
       {
-        "title": "In My Head",
-        "artist": "Halfway to Michigan",
-        "length": 149230,
-        "releaseDate": "2023-08-21T00:00:00.000Z"
-      },
-      {
         "title": "John, Take Me with You",
         "artist": "JW Francis",
         "length": 217000,
@@ -186,18 +216,6 @@
         "releaseDate": "2023-11-18T00:00:00.000Z"
       },
       {
-        "title": "Spirit",
-        "artist": "Practically People",
-        "length": 137094,
-        "releaseDate": "2023-11-18T00:00:00.000Z"
-      },
-      {
-        "title": "Marlboro Mountain",
-        "artist": "Sweet Bike",
-        "length": 191294,
-        "releaseDate": "2023-11-18T00:00:00.000Z"
-      },
-      {
         "title": "Participation Trophy Wife",
         "artist": "Thanks! I Hate It",
         "length": 194177,
@@ -216,12 +234,6 @@
         "releaseDate": "2024-01-17T00:00:00.000Z"
       },
       {
-        "title": "No Remedy",
-        "artist": "Levia",
-        "length": 285000,
-        "releaseDate": "2024-01-17T00:00:00.000Z"
-      },
-      {
         "title": "Numb the Mind",
         "artist": "NyxTheShield",
         "length": 275348,
@@ -234,27 +246,9 @@
         "releaseDate": "2024-01-17T00:00:00.000Z"
       },
       {
-        "title": "Voidwalker",
-        "artist": "Inflicted",
-        "length": 265241,
-        "releaseDate": "2024-03-09T00:00:00.000Z"
-      },
-      {
         "title": "Poser",
         "artist": "Luminism",
         "length": 199783,
-        "releaseDate": "2024-03-09T00:00:00.000Z"
-      },
-      {
-        "title": "Bathe in Blood",
-        "artist": "Parasiticide",
-        "length": 186764,
-        "releaseDate": "2024-03-09T00:00:00.000Z"
-      },
-      {
-        "title": "Allure",
-        "artist": "Shibito",
-        "length": 233655,
         "releaseDate": "2024-03-09T00:00:00.000Z"
       },
       {
@@ -309,12 +303,6 @@
         "title": "Discipline",
         "artist": "Nine Inch Nails",
         "length": 306885,
-        "releaseDate": "2024-06-10T00:00:00.000Z"
-      },
-      {
-        "title": "Vehemence",
-        "artist": "Reo",
-        "length": 85200,
         "releaseDate": "2024-06-10T00:00:00.000Z"
       },
       {
@@ -739,9 +727,9 @@
   "version": {
     "type": "embedded",
     "version": {
-      "uuid": "a2f2f95a-8210-40b4-ad7e-701d2497fe57",
-      "tag": "official-2026-09-04-0",
-      "release": "2026-09-04T15:51:10.0638377Z",
+      "uuid": "11971de9-f114-42e9-a970-be785c8550e5",
+      "tag": "official-2027-01-01-0",
+      "release": "2027-01-01T18:46:02.6971829Z",
       "content": [
         {
           "platforms": [
@@ -751,11 +739,11 @@
           ],
           "files": [
             {
-              "url": "https://github.com/YARC-Official/Official-Setlist-Public/releases/download/official-2026-09-04-0/official-0.7z",
+              "url": "https://github.com/YARC-Official/Official-Setlist-Public/releases/download/official-2027-01-01-0/official-0.7z",
               "fileType": "encrypted"
             },
             {
-              "url": "https://github.com/YARC-Official/Official-Setlist-Public/releases/download/official-2026-09-04-0/official-1.7z",
+              "url": "https://github.com/YARC-Official/Official-Setlist-Public/releases/download/official-2027-01-01-0/official-1.7z",
               "fileType": "encrypted"
             }
           ]
