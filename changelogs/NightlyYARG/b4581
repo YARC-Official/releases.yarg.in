@@ -1,0 +1,34 @@
+{
+  "commits": [
+    {
+      "sha": "af013ef5da8ce52b769bf9cc19c88392f9364bad",
+      "author": "polson",
+      "summary": ".sng clean background loading fix",
+      "description": ""
+    },
+    {
+      "sha": "7a4ccd42971c9e9bfcbd61c8225b7adb67954d7c",
+      "author": "Supersonicboss1",
+      "summary": "Performer event fixes (YARG.Core #544)",
+      "description": "* Fix coalescing for same-tick different length performer events\n\n- to do this, they no longer coalesce at all by performer, each event represents a single performer.\n- this only applies to singalong and spotlight\n\n* Insert events from the back\n\n* Fix OrderedInsertFromFront/Back not inserting into an empty list\n\n- Using front as an example, if it reached the end of the list and never found anything greater than it, it would reach the end and never insert.\n\n* Prevent group singalongs being loaded multiple times from different lipsync files if identical\n\n* Correctly pair milo performer events\n\n---------\n\nCo-authored-by: polson <302882+polson@users.noreply.github.com>"
+    },
+    {
+      "sha": "fe29d97a5ba40407f8da0f5b4d89b768f8a56bcb",
+      "author": "Pharylon",
+      "summary": "Fix camera cuts from MIDI venue tracks (YARG.Core #531)",
+      "description": "* Read the shot name from do_directed_cut camera events\n\n* Keep the last camera cut of a MIDI venue track"
+    },
+    {
+      "sha": "36bd6a14eff2dee61a2d67eb8ecd3e1d5d81c563",
+      "author": "trainlos",
+      "summary": "Fix swapped voc viseme weights (YARG.Core #542)",
+      "description": ""
+    },
+    {
+      "sha": "3dbae537cbc76a495dcb6aeef9f8136e977bc8d8",
+      "author": "Supersonicboss1",
+      "summary": "Fix coalescing for same-tick different length performer events (#1973)",
+      "description": "- to do this, they no longer coalesce at all by performer, each event represents a single performer.\n- this only applies to singalong and spotlight"
+    }
+  ]
+}
