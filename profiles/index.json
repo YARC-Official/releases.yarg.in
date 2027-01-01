@@ -644,7 +644,7 @@
       "url": "https://releases.yarg.in/profiles/937f97eb-0a9b-4bc0-9a8e-f8bb6332c63d/",
       "release": "2027-01-01T18:55:56.2565156Z",
       "name": "YARG Setlist 2",
-      "iconUrl": "@/icons/Setlist2.png",
+      "iconUrl": "https://releases.yarg.in/profiles/937f97eb-0a9b-4bc0-9a8e-f8bb6332c63d/Setlist2.png",
       "bannerUrl": "@/banners/SetlistFront.png",
       "localeOverrides": {}
     }

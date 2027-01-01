@@ -4,7 +4,7 @@
   "metadata": {
     "name": "YARG Setlist 2",
     "description": "The second official setlist of YARG is in development, and is brought to you by YARG\u0027s amazing and talented charting team. With an eventual goal of around 100 songs, the setlist aims to highlight underground bands and artists from a wide range of scenes and genres.",
-    "iconUrl": "@/icons/Setlist2.png",
+    "iconUrl": "https://releases.yarg.in/profiles/937f97eb-0a9b-4bc0-9a8e-f8bb6332c63d/Setlist2.png",
     "bannerBackUrl": "@/banners/SetlistFront.png",
     "initialRelease": "2027-01-01T18:55:56.2565156Z",
     "newsCategory": "setlist_official",
