@@ -1,5 +1,9 @@
 [
   {
+    "tagName": "b4585",
+    "publishedAt": "2027-01-02T07:15:18Z"
+  },
+  {
     "tagName": "b4581",
     "publishedAt": "2027-01-01T07:59:38Z"
   },
@@ -394,9 +398,5 @@
   {
     "tagName": "b4016",
     "publishedAt": "2026-09-01T05:46:53Z"
-  },
-  {
-    "tagName": "b4013",
-    "publishedAt": "2026-08-31T19:30:48Z"
   }
 ]
