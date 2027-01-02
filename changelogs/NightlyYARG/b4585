@@ -1,0 +1,28 @@
+{
+  "commits": [
+    {
+      "sha": "ef7a3d8171e91a21cafda7f154765240390a0d09",
+      "author": "wyrdough",
+      "summary": "0.16 version/motd update",
+      "description": ""
+    },
+    {
+      "sha": "78cd06f318fef0a6c1eaf4f7acb8dabc96db5f16",
+      "author": "Supersonicboss1",
+      "summary": "Fix custom guitarists having broken directed cuts (#1975)",
+      "description": ""
+    },
+    {
+      "sha": "b456cc48d0d068cd37288bbae41382ac66fd8fb6",
+      "author": "Supersonicboss1",
+      "summary": "Fix default clips not being reset after singalong ends",
+      "description": ""
+    },
+    {
+      "sha": "62cdbbe2751e99f2cf9ccfeea120af5d155e24a5",
+      "author": "Supersonicboss1",
+      "summary": "Update replay version localization keys",
+      "description": ""
+    }
+  ]
+}
